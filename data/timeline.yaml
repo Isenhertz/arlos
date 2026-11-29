@@ -302,6 +302,20 @@ events:
     match: "Siege of Santra|Ereador"
     sources: ["Organisations/Commonwealth of Principalities/Commonwealth of Principalities.md"]
 
+  - id: choir-paddlewheelers
+    year: 1390
+    circa: true
+    era: aetheric
+    title: Large choir engines drive the first paddlewheelers and pontoon aeronaves; miniaturisation brings the motor launch in the early fifteenth century
+    sources: ["Material Reality/Engineering/Arlosian Engines.md"]
+
+  - id: choir-road-vehicles
+    year: 1420
+    circa: true
+    era: aetheric
+    title: The first open-choir road vehicles appear, after the hull and the airship have carried choirs for a generation
+    sources: ["Material Reality/Engineering/Arlosian Engines.md"]
+
   - id: crude-cells-academy
     year: 1420
     circa: true
@@ -369,6 +383,12 @@ events:
     title: The Great War
     match: "Great War \\("
     sources: ["Timekeeping/Events/The Great War A Chronological Account.md", "Organisations/Lavion and its Vassals/Balboa.md"]
+
+  - id: field-charger
+    year: 1561
+    era: imperial
+    title: Lances in the Great War field the first choir-driven field chargers for their brassbacks
+    sources: ["Material Reality/Engineering/Arlosian Engines.md"]
 
   - id: piatrium-barvella
     year: 1571

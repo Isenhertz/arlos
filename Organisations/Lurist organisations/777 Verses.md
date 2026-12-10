@@ -15,35 +15,23 @@ aliases:
 ---
 The Book of 777 Verses is the first and highest part of the Lore of Light, the direct fruit of the Prophet's revelation and the one text held in common by every rite and church of the Communion of the Enlightened. Its numbering is a dozenal count of seven gross, seven dozen, and seven -- or 1099 verses by decimal reckoning.
 
+The structure of the Book falls into three tiers of decreasing length: The seven-gross *Prophet's Path* runs from verse 1 to verse 700, a gross of verses to each cycle; the Teachings run from 701 to 770, a dozen each; finally, the Seven Instructions are the last seven verses, 771 to 777, which form the core commandments of the faith.
+
 ## Naming
 
-The Prophet never set out to make a book. He composed canticles to be sung and taught in parables to be repeated, and what he left behind was a body of remembered speech held in the mouths of the faithful for the better part of two centuries before Tar-Essari ordered the first copying. The official written canon is younger than the text itself by the whole span of the early Judgeship, and nearly every name the Book carries preserves some stage of that history, or some use to which one part of it is put.
+The Prophet never set out to make a book; his canticles and parables formed a body of orally transmitted knowledge passed among the faithful for the better part of two centuries before Tar-Essari ordered the first copying. The *Book of Verses*, also known as the *777 Verses* or simply *the Canticles*, is the canonical text of the faith, distinct from the later *Book of Judges*, and in the east from the *Book of the Road* as well. 
 
-The oldest and plainest title is simply the *777 Verses*, and it is acknowledged in every rite without argument, since the count is the one thing about the Book that no one disputes. The *Book of Verses* is the canonical form, and exists chiefly to mark the distinction from the later *Book of Judges*, and in the east from the *Book of the Road* as well. The *Canticles* is older than both and belongs to the oral era, archaic in ordinary use but kept alive wherever harmonic song and prosody carry doctrinal weight, most of all among the Psalterians.
+The first part, the seven-gross cycle dealing with the lifetime and parables of the prophet, is long enough that it can be found as a book of its own, and in that form it is usually called the *Prophet's Path*, with the rest following as a smaller companion volume. The east leans readily on the pairing this produces, setting the *Path* beside the *Road*.
 
-The Seven Gross Cycle is long enough to be bound on its own, and in that form it is usually called the *Prophet's Path*, with the Teachings and the Instructions following as a smaller companion volume. The east leans readily on the pairing this produces, setting the *Path* beside the *Road*.
-
-The *Seven Verses*, or simply the *Verses*, is vernacular shorthand for the Instructions alone. What it most often means is a physical object: an inscription of the seven displayed at a household niche and honored there alongside patron saints and the remembered dead. Someone who "knows their Verses" is accordingly either a pious person or a person practiced at concealing how they break them, and which is meant depends entirely on the speaker's tone.
-
-The *Enlightened Verses*, or the *Enlightened Words*, begins as a title of reverence for the Book and is commonly stretched to cover the canon entire, *Judges* and *Later Lore* included.
+The *Seven Verses*, or simply the *Verses*, is instead a vernacular shorthand for the Instructions alone. Particularly in the Orthodox west, it most often means a physical object of household reverence, an artistically rendered inscription of the seven to be displayed at a household niche alongside patron saints and the remembered dead.
 
 The *Ashen Book* strictly names the fragment recovered at An-Mirda, held in the North to be the oldest surviving form, a claim that passes over the Kharunite insistence that their own version stands plainly older than anything Tar-Essari's copyists produced. Northern clergy and Church Militant officials use the name pars pro toto for the whole canon, with the weight of the burned holy city behind it.
 
-The *Plain Verses* names the Concordian rendering in contemporary speech, a thing unthinkable to Orthodoxy and Antidiscordianism alike, and the name is used as praise and as reproach depending on who says it.
+Titles such as the *Enlightened Verses*, *Book of the Eternal Light*, or similar, are commonly applied to the canon entire, *Judges* and *Later Lore* included.
 
-The *Book of the Eternal Light* is the missionary's title, reserved for introducing the Book to heathens who have no reason yet to care how many verses it holds or which of its parts is which.
+## The Prophet's Path
 
-## Structure
-
-The Book falls into three tiers of decreasing length. The Seven Gross Cycle runs from verse 1 to verse 700, a gross to each cycle. The Seven Dozen Teachings run from 701 to 770, a dozen to each Teaching. The Seven Instructions are the last seven verses, 771 to 777, and the last of them, Verse 777, gives the Ultimoversians their name.
-
-The tiers are not merely a division of the material. They are a progression. The Cycle is the Prophet speaking of what he lived; the Teachings are the same man explaining what it meant; the Instructions are what a person is to do about it tomorrow morning. Length contracts, the voice moves from witness to teacher to plain command, and the reader is carried from the scattered particulars of one life toward a handful of sentences a child can hold.
-
-The sevenfold division at every tier serves recitation before it serves theology. A gross is what two hands count in the dozenal manner, the joints of one hand tallied by its own thumb while the other hand keeps the dozens, so a reciter who reaches the end of a cycle with the second hand unclosed knows that verses have been lost. Seven cycles, seven Teachings, seven Instructions give a keeper of the text three nested counts against which any recitation can be checked.
-
-## The Seven Gross Cycle
-
-The Cycle recounts the Prophet's life in his own words. It is not a biography and does not pretend to be one. It proceeds as a long succession of episodes and parables, apparently independent of one another, grouped by theme and not by time, with no marked boundary between the end of one episode and the beginning of the next. Where the seams fall, and in what order the events of the Prophet's life actually stood, has been argued for the whole life of the faith, and the arrangement of the commentary literature imitates the arrangement of the Cycle itself, gathering like with like and leaving chronology to the reader.
+The Path recounts the Prophet's life in his own words. It is not a biography but a long succession of episodes and parables, told independent of one another, grouped by theme and not by time. In what order the events of the Prophet's life actually stood has been argued for the whole life of the faith, and the arrangement of the commentary literature imitates the arrangement of the Cycle itself, gathering like with like and leaving chronology to the reader.
 
 The seven cycles take their traditional names from the concern that dominates each: the Household and the Treasury, Measure, the Stair, the House, the Road, the Forces and the Practices, and the Light. The titles are the work of later hands. The Book supplies no headings.
 

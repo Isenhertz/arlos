@@ -295,12 +295,26 @@ events:
     match: "Fiurisci followed"
     sources: ["Organisations/Lavion and its Vassals/Balboa.md"]
 
+  - id: ring-engines
+    year: 1340
+    circa: true
+    era: aetheric
+    title: The Academy closes the thermoacoustic pipe into a ring; the first ring engines drive the small dirigibles
+    sources: ["Material Reality/Engineering/Arlosian Engines.md"]
+
   - id: crisis-of-the-commonwealth
     year: 1341
     era: aetheric
     title: Crisis of the Commonwealth and the Siege of Santra (Ereador syn Emsar)
     match: "Siege of Santra|Ereador"
     sources: ["Organisations/Commonwealth of Principalities/Commonwealth of Principalities.md"]
+
+  - id: first-aetheric-choirs
+    year: 1360
+    circa: true
+    era: aetheric
+    title: Self-harmonising resonance design is formalised and the first aetheric choirs are built, the pipe bank serving as the Resonance of a varnite lattice
+    sources: ["Material Reality/Engineering/Arlosian Engines.md", "Material Reality/Engineering/Arlosian Material Science.md"]
 
   - id: choir-paddlewheelers
     year: 1390

@@ -10,7 +10,7 @@ The serious business of the age remained maritime. The Age of Corsairs would lat
 
 ## 1300s AR: Feast-day balloons and the taming of the taboo
 
-By the 13th century AR, the Golden Age of Aetherics is underway. Cities adopt [[The Breath of the City|compressoriums]], [[Arlosian Engines|choir engines]] evolve from crude acoustic blowers into serious machines, and pneumatics start creeping into civic life.
+By the 13th century AR, the Golden Age of Aetherics is underway. Cities adopt [[The Breath of the City|compressoriums]], [[Arlosian Engines|thermoacoustic engines]] evolve from crude acoustic blowers into serious machines, and pneumatics start creeping into civic life.
 
 In that context, the old taboo gets defanged by rebranding flying as a harmless spectacle.
 
@@ -22,11 +22,11 @@ But those feast-day rigs are also a laboratory. They let artisans watch how enve
 
 ## 1320-1360 AR: Proto-dirigibles and the birth of dynamic lift
 
-Right on schedule, aetheric engineering throws more fuel on the fire. Through the first half of the 14th century, Academy savants close their thermoacoustic pipes into rings and insert regenerators and heat exchangers, and by mid-century they produce proper traveling-wave choir engines: compact, reliable acoustic heat engines that can feed steady power into pistons, fans, and screws.
+Right on schedule, aetheric engineering throws more fuel on the fire. Through the first half of the 14th century, Academy savants close their thermoacoustic pipes into rings and insert regenerators and heat exchangers, and by mid-century they produce proper traveling-wave ring engines: compact, reliable acoustic heat engines that can feed steady power into pistons, fans, and screws.
 
 Someone, inevitably, bolts one to a gas bag.
 
-The first proto-dirigibles are essentially elongated feast-day balloons with a gondola that carries a small choir engine driving a propeller. They are baggy, draggy, and structurally terrified of their own size. Envelopes are patchwork; frames are rope, cane, and light timber tripods. They fly low and slow, mostly along river valleys and coasts, so a crash means a dunking rather than a crater.
+The first proto-dirigibles are essentially elongated feast-day balloons with a gondola that carries a small ring engine driving a propeller. They are baggy, draggy, and structurally terrified of their own size. Envelopes are patchwork; frames are rope, cane, and light timber tripods. They fly low and slow, mostly along river valleys and coasts, so a crash means a dunking rather than a crater.
 
 The breakthroughs in this period are not glamorous but vital: pilots and designers notice that when you move an elongated hull forward, it stops wallowing and starts riding on its own airflow. Fins and rudders suddenly have authority; a slightly cambered envelope or hull yields measurable dynamic lift, taking some of the load off the gas. This is not yet formalised, but it is good engineering instinct, backed by experience on the water with keels and hulls. Similarly, drawing on centuries of sail lore, riggers treat the envelope and its fins like a vertical rig, such that trimming lines, reefable stabiliser surfaces, and catenary suspensions appear. From the musical tradition of organ-building comes experience with reliable valve arrays, which is exactly what you need to throttle choir engines and manage ballonet pressure safely.
 

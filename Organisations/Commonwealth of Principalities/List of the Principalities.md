@@ -34,15 +34,15 @@ A ℳ marks members of the Merseal Compact, a powerful trade league
 ## Example Spiritual Principalities of the 31 total
 
 1. **Prince-Bishopric of Damasuur** * ‡ †  
-    see on the Red River; seat of the current High Prince, His Most Serene Concordance the High Prince-Bishop Paltraven syn Darmal.
+    see on the Red River; seat of the current High Prince, Prince-Bishop Paltraven syn Darmal.
 2. **Prince-Abbacy of Cordaiven** ‡
-3. **Prince-Bishopric of Meravon**  
+3. **Prince-Bishopric of Meran**  
 4. **Prince-Abbacy of Oakhaven**  
 5. **Prince-Bishopric of Windervale**  
 6. **Prince-Bishopric of Veld-Asca**   
 7. **Prince-Abbacy of Whitton**  
 8. **Prince-Abbacy of Dawn's Ring** ‡
-    situated on the tip of the Stranic half of the Suurian Gates, within sight of froof the coast of An-Suur; oldest Lurist settlement on the continent.
+    situated on the tip of the Stranic half of the Suurian Gates, within sight of the coast of An-Suur; oldest Lurist settlement on the continent.
 9. **Prince-Bishopric of Glaiven**  
 
 ## Example Municipal Principalities of 28 total

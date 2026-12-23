@@ -42,7 +42,7 @@ Outside Svenu, hacksilver is tallied by weight to ensure no clipped or underweig
 
 Other than weight, the shape and size of the Pund is far from standardized, allowing large variety: Bars are stamped with the mint seal, while armbands or torques are often decorated with knotwork or personal/family marks; and in fact such decorated hacksilver can carry a slight prestige premium exchange rate over the raw silver.
 
-By the 16th century, the monetary practices of the Circulean have given rise to individually minted skillings, modern coinage in the form of wedges such that multiples form a circle; these exist as _tvieki_, _thrieki_, and _fjorfeki_ -- "halfs", "thirds", and "quarters", thus worth 6, 4, 3 sk respectively.
+By the 16th century, the monetary practices of the Circulean have given rise to individually minted skillings, modern coinage in the form of wedges such that multiples form a circle; these exist as _tvieki_, _thrieki_, and _fjorki_ -- "halfs", "thirds", and "quarters", thus worth 6, 4, 3 sk respectively.
 
 ## **Vel Kiriya** -- _Velkirian Dinar_
 

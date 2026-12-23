@@ -31,7 +31,7 @@ _(Ceremonial Order of Rank and Honor)_
 ## ✦ THE ROYAL CROWN VASSAL
 
 5. **The Prince/Princess of Balboa** _(Royal Crown Vassal)_  
-     _Style:_ _Her Royal Grace the Principessa Serenissima_  
+     _Style:_ _His/Her Royal Grace the Principe/Principessa_  
      _Notes:_ The only territory within Lavion granted this unique, semi-independent status. Ranks immediately after royal kin.
     
 
@@ -45,7 +45,7 @@ _(Ceremonial Order of Rank and Honor)_
     
 7. **The Exarchs of the Sacred Synod**  
      _Style:_ _His/Her Eminence_  
-     _Notes:_ Function as royal-level dignitaries in processions and councils. Among them, the **Primicerius of the Book** and **Grand Penitentiary of Light** often take precedence by function.
+     _Notes:_ Function as royal-level dignitaries in processions and councils.
     
 
 ---
@@ -93,7 +93,7 @@ _(Ceremonial Order of Rank and Honor)_
      _Style:_ _His Martial Grace_  
      _Notes:_ Treated as Marquises when in military procession, but as Bishops in clerical affairs.
     
-17. **Canon-Militant / Abbots and Abbesses**  
+17. **Canons-Militant / Abbots and Abbesses**  
      _Style:_ _Reverend Father/Mother_  
      _Notes:_ Defer to nobility in court but hold precedence in religious rites.
     
@@ -111,8 +111,8 @@ _(Ceremonial Order of Rank and Honor)_
      _Notes:_ Appointed by the Sovereign. Ranks below barons but above untitled gentry.
     
 21. **Royal Advisors, Court Magisters, and Scholars of the Grand Academy**  
-     _Style:_ _Magister / Magistrix / Learned One_  
-     _Notes:_ Precedence depends on the dignity of office. The Magistra Plenipotentiary of the Academy ranks near Dukes.
+     _Style:_ _Magister / Magistra / Learned One_  
+     _Notes:_ Precedence depends on the dignity of office. The Archdeacon and the Magister/Magistra Plenipotentiary of the Academy rank near Dukes.
     
 22. **Common Lords Mayor, Burgomasters, and Gentry**  
      _Style:_ _Lord Mayor / Master_  

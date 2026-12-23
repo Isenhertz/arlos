@@ -68,254 +68,31 @@
     "debugMode": false
   },
   "cachedCounts": {
-    "README.md": {
+    "Timekeeping/Timelines/Timeline of the Realm.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 239,
+      "wordCount": 5,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.7966666666666666,
-      "characterCount": 1824,
-      "nonWhitespaceCharacterCount": 1519,
-      "newlineCount": 34,
-      "readingTimeInMinutes": 0.9018867924528302,
+      "pageCount": 0.016666666666666666,
+      "characterCount": 78,
+      "nonWhitespaceCharacterCount": 62,
+      "newlineCount": 9,
+      "readingTimeInMinutes": 0.018867924528301886,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1795596382129,
-      "modifiedDate": 1795606687491,
-      "sizeInBytes": 1824,
+      "createdDate": 1795596382139,
+      "modifiedDate": 1795596382139,
+      "sizeInBytes": 78,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.7966666666666666,
-        "wordCount": 239,
-        "characterCount": 1824,
-        "nonWhitespaceCharacterCount": 1519,
-        "newlineCount": 34
-      }
-    },
-    "tools/lint_rules.py": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382175,
-      "modifiedDate": 1795596382175,
-      "sizeInBytes": 6377,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "tools/lint.py": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382174,
-      "modifiedDate": 1795596382174,
-      "sizeInBytes": 7798,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "tools/corpus.py": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382173,
-      "modifiedDate": 1795596382173,
-      "sizeInBytes": 1574,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "tools/links.py": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382174,
-      "modifiedDate": 1795596382174,
-      "sizeInBytes": 2270,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "tools/check_timeline.py": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382173,
-      "modifiedDate": 1795596382173,
-      "sizeInBytes": 6921,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Timekeeping/Calendars_of_Arlos_Reference.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 4988,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 16.626666666666665,
-      "characterCount": 31356,
-      "nonWhitespaceCharacterCount": 25520,
-      "newlineCount": 260,
-      "readingTimeInMinutes": 18.82264150943396,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [
-        "Calendars of Arlos"
-      ],
-      "createdDate": 1795596382131,
-      "modifiedDate": 1795607769883,
-      "sizeInBytes": 31452,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 16.626666666666665,
-        "wordCount": 4988,
-        "characterCount": 31356,
-        "nonWhitespaceCharacterCount": 25520,
-        "newlineCount": 260
-      },
-      "frontmatter": {
-        "aliases": [
-          "Calendars of Arlos"
-        ]
-      }
-    },
-    "Timekeeping/Technology Snapshot 1420s.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2467,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 8.223333333333333,
-      "characterCount": 16443,
-      "nonWhitespaceCharacterCount": 13834,
-      "newlineCount": 81,
-      "readingTimeInMinutes": 9.309433962264151,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382135,
-      "modifiedDate": 1795607769884,
-      "sizeInBytes": 16449,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 8.223333333333333,
-        "wordCount": 2467,
-        "characterCount": 16443,
-        "nonWhitespaceCharacterCount": 13834,
-        "newlineCount": 81
-      }
-    },
-    "Timekeeping/Timelines/Timeline of the Circle Sea.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 3808,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 12.693333333333333,
-      "characterCount": 25045,
-      "nonWhitespaceCharacterCount": 20995,
-      "newlineCount": 103,
-      "readingTimeInMinutes": 14.369811320754717,
-      "linkCount": 59,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382138,
-      "modifiedDate": 1795729391384,
-      "sizeInBytes": 25058,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 12.693333333333333,
-        "wordCount": 3808,
-        "characterCount": 25045,
-        "nonWhitespaceCharacterCount": 20995,
-        "newlineCount": 103
+        "pageCount": 0.016666666666666666,
+        "wordCount": 5,
+        "characterCount": 78,
+        "nonWhitespaceCharacterCount": 62,
+        "newlineCount": 9
       }
     },
     "Timekeeping/Timelines/Timeline of the Hierophancy.md": {
@@ -342,6 +119,60 @@
         "wordCount": 5,
         "characterCount": 77,
         "nonWhitespaceCharacterCount": 63,
+        "newlineCount": 8
+      }
+    },
+    "Timekeeping/Timelines/Timeline of the Circle Sea.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 3800,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 12.666666666666666,
+      "characterCount": 24905,
+      "nonWhitespaceCharacterCount": 20965,
+      "newlineCount": 103,
+      "readingTimeInMinutes": 14.339622641509434,
+      "linkCount": 59,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382138,
+      "modifiedDate": 1798028766811,
+      "sizeInBytes": 24918,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 12.693333333333333,
+        "wordCount": 3808,
+        "characterCount": 25045,
+        "nonWhitespaceCharacterCount": 20995,
+        "newlineCount": 103
+      }
+    },
+    "Timekeeping/Timelines/Timeline of Antiquity.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 5,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.016666666666666666,
+      "characterCount": 80,
+      "nonWhitespaceCharacterCount": 66,
+      "newlineCount": 8,
+      "readingTimeInMinutes": 0.018867924528301886,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382137,
+      "modifiedDate": 1795596382137,
+      "sizeInBytes": 80,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.016666666666666666,
+        "wordCount": 5,
+        "characterCount": 80,
+        "nonWhitespaceCharacterCount": 66,
         "newlineCount": 8
       }
     },
@@ -381,60 +212,6 @@
         ]
       }
     },
-    "Timekeeping/Timelines/Timeline of the Realm.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 5,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.016666666666666666,
-      "characterCount": 78,
-      "nonWhitespaceCharacterCount": 62,
-      "newlineCount": 9,
-      "readingTimeInMinutes": 0.018867924528301886,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382139,
-      "modifiedDate": 1795596382139,
-      "sizeInBytes": 78,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.016666666666666666,
-        "wordCount": 5,
-        "characterCount": 78,
-        "nonWhitespaceCharacterCount": 62,
-        "newlineCount": 9
-      }
-    },
-    "Timekeeping/Timelines/Timeline of Antiquity.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 5,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.016666666666666666,
-      "characterCount": 80,
-      "nonWhitespaceCharacterCount": 66,
-      "newlineCount": 8,
-      "readingTimeInMinutes": 0.018867924528301886,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382137,
-      "modifiedDate": 1795596382137,
-      "sizeInBytes": 80,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.016666666666666666,
-        "wordCount": 5,
-        "characterCount": 80,
-        "nonWhitespaceCharacterCount": 66,
-        "newlineCount": 8
-      }
-    },
     "Timekeeping/The Moons.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -443,7 +220,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 0.4666666666666667,
-      "characterCount": 826,
+      "characterCount": 814,
       "nonWhitespaceCharacterCount": 670,
       "newlineCount": 13,
       "readingTimeInMinutes": 0.5283018867924528,
@@ -451,8 +228,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382136,
-      "modifiedDate": 1795596382136,
-      "sizeInBytes": 826,
+      "modifiedDate": 1798039552312,
+      "sizeInBytes": 814,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 0.4666666666666667,
@@ -460,6 +237,33 @@
         "characterCount": 826,
         "nonWhitespaceCharacterCount": 670,
         "newlineCount": 13
+      }
+    },
+    "Timekeeping/Technology Snapshot 1420s.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2467,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 8.223333333333333,
+      "characterCount": 16363,
+      "nonWhitespaceCharacterCount": 13834,
+      "newlineCount": 81,
+      "readingTimeInMinutes": 9.309433962264151,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382135,
+      "modifiedDate": 1798039561852,
+      "sizeInBytes": 16369,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 8.223333333333333,
+        "wordCount": 2467,
+        "characterCount": 16443,
+        "nonWhitespaceCharacterCount": 13834,
+        "newlineCount": 81
       }
     },
     "Timekeeping/Events/War of the Three Kings.md": {
@@ -506,20 +310,20 @@
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 7585,
+      "wordCount": 6519,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 25.283333333333335,
-      "characterCount": 46598,
-      "nonWhitespaceCharacterCount": 38741,
-      "newlineCount": 124,
-      "readingTimeInMinutes": 28.62264150943396,
+      "pageCount": 21.73,
+      "characterCount": 40262,
+      "nonWhitespaceCharacterCount": 33612,
+      "newlineCount": 118,
+      "readingTimeInMinutes": 24.6,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382134,
-      "modifiedDate": 1795729391374,
-      "sizeInBytes": 46600,
+      "modifiedDate": 1798028718796,
+      "sizeInBytes": 40264,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 25.283333333333335,
@@ -606,105 +410,41 @@
         ]
       }
     },
-    "Lurist_Dress_The_Head.md": {
+    "Timekeeping/Calendars_of_Arlos_Reference.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 4975,
+      "wordCount": 4988,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 16.583333333333332,
-      "characterCount": 28430,
-      "nonWhitespaceCharacterCount": 23154,
-      "newlineCount": 181,
-      "readingTimeInMinutes": 18.77358490566038,
+      "pageCount": 16.626666666666665,
+      "characterCount": 31097,
+      "nonWhitespaceCharacterCount": 25520,
+      "newlineCount": 260,
+      "readingTimeInMinutes": 18.82264150943396,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [
-        "head covering",
-        "clean brow",
-        "six-gored cap",
-        "contract headcloth",
-        "sailor's ring",
-        "masking nights"
+        "Calendars of Arlos"
       ],
-      "createdDate": 1795677784958,
-      "modifiedDate": 1795677784960,
-      "sizeInBytes": 28565,
+      "createdDate": 1795596382131,
+      "modifiedDate": 1798039553522,
+      "sizeInBytes": 31190,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 16.583333333333332,
-        "wordCount": 4975,
-        "characterCount": 28430,
-        "nonWhitespaceCharacterCount": 23154,
-        "newlineCount": 181
+        "pageCount": 16.626666666666665,
+        "wordCount": 4988,
+        "characterCount": 31356,
+        "nonWhitespaceCharacterCount": 25520,
+        "newlineCount": 260
       },
       "frontmatter": {
         "aliases": [
-          "head covering",
-          "clean brow",
-          "six-gored cap",
-          "contract headcloth",
-          "sailor's ring",
-          "masking nights"
+          "Calendars of Arlos"
         ]
       }
     },
-    "sources/Eastern_Rite_source.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 3608,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 12.026666666666667,
-      "characterCount": 22387,
-      "nonWhitespaceCharacterCount": 18580,
-      "newlineCount": 120,
-      "readingTimeInMinutes": 13.615094339622642,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382170,
-      "modifiedDate": 1795596382170,
-      "sizeInBytes": 22389,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 12.026666666666667,
-        "wordCount": 3608,
-        "characterCount": 22387,
-        "nonWhitespaceCharacterCount": 18580,
-        "newlineCount": 120
-      }
-    },
-    "sources/Invoking_old_source.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2904,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 9.68,
-      "characterCount": 17945,
-      "nonWhitespaceCharacterCount": 14931,
-      "newlineCount": 66,
-      "readingTimeInMinutes": 10.958490566037735,
-      "linkCount": 2,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795606520643,
-      "modifiedDate": 1795606520644,
-      "sizeInBytes": 18059,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 9.68,
-        "wordCount": 2904,
-        "characterCount": 17945,
-        "nonWhitespaceCharacterCount": 14931,
-        "newlineCount": 66
-      }
-    },
-    "sources/Lurism_Catechism_Table.csv": {
+    "tools/lint_rules.py": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -719,9 +459,117 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1795596382171,
-      "modifiedDate": 1795596382171,
-      "sizeInBytes": 54261,
+      "createdDate": 1795596382175,
+      "modifiedDate": 1795596382175,
+      "sizeInBytes": 6377,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "tools/lint.py": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382174,
+      "modifiedDate": 1795596382174,
+      "sizeInBytes": 7798,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "tools/links.py": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382174,
+      "modifiedDate": 1795596382174,
+      "sizeInBytes": 2270,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "tools/corpus.py": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382173,
+      "modifiedDate": 1795596382173,
+      "sizeInBytes": 1574,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "tools/check_timeline.py": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382173,
+      "modifiedDate": 1795596382173,
+      "sizeInBytes": 6921,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -758,6 +606,87 @@
         "newlineCount": 42
       }
     },
+    "sources/Lurism_Catechism_Table.csv": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382171,
+      "modifiedDate": 1795596382171,
+      "sizeInBytes": 54261,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "sources/Invoking_old_source.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2904,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.68,
+      "characterCount": 17945,
+      "nonWhitespaceCharacterCount": 14931,
+      "newlineCount": 66,
+      "readingTimeInMinutes": 10.958490566037735,
+      "linkCount": 2,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795606520643,
+      "modifiedDate": 1795606520644,
+      "sizeInBytes": 18059,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.68,
+        "wordCount": 2904,
+        "characterCount": 17945,
+        "nonWhitespaceCharacterCount": 14931,
+        "newlineCount": 66
+      }
+    },
+    "sources/Eastern_Rite_source.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 3608,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 12.026666666666667,
+      "characterCount": 22387,
+      "nonWhitespaceCharacterCount": 18580,
+      "newlineCount": 120,
+      "readingTimeInMinutes": 13.615094339622642,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382170,
+      "modifiedDate": 1795596382170,
+      "sizeInBytes": 22389,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 12.026666666666667,
+        "wordCount": 3608,
+        "characterCount": 22387,
+        "nonWhitespaceCharacterCount": 18580,
+        "newlineCount": 120
+      }
+    },
     "sources/Church_of_the_Light_source.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -785,93 +714,101 @@
         "newlineCount": 162
       }
     },
-    "Lurist_Dress_The_Torso_and_Arms.md": {
+    "README.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 4351,
+      "wordCount": 239,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 14.503333333333334,
-      "characterCount": 24745,
-      "nonWhitespaceCharacterCount": 20128,
-      "newlineCount": 161,
-      "readingTimeInMinutes": 16.418867924528303,
+      "pageCount": 0.7966666666666666,
+      "characterCount": 1824,
+      "nonWhitespaceCharacterCount": 1519,
+      "newlineCount": 34,
+      "readingTimeInMinutes": 0.9018867924528302,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [
-        "vestments",
-        "sleeve-binding",
-        "tender's cloth",
-        "creed band",
-        "wrist-thread",
-        "chain of office",
-        "wool rule",
-        "pyrewright"
-      ],
-      "createdDate": 1795677784968,
-      "modifiedDate": 1795677784968,
-      "sizeInBytes": 24904,
+      "aliases": null,
+      "createdDate": 1795596382129,
+      "modifiedDate": 1795606687491,
+      "sizeInBytes": 1824,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 14.503333333333334,
-        "wordCount": 4351,
-        "characterCount": 24745,
-        "nonWhitespaceCharacterCount": 20128,
-        "newlineCount": 161
-      },
-      "frontmatter": {
-        "aliases": [
-          "vestments",
-          "sleeve-binding",
-          "tender's cloth",
-          "creed band",
-          "wrist-thread",
-          "chain of office",
-          "wool rule",
-          "pyrewright"
-        ]
+        "pageCount": 0.7966666666666666,
+        "wordCount": 239,
+        "characterCount": 1824,
+        "nonWhitespaceCharacterCount": 1519,
+        "newlineCount": 34
       }
     },
-    "Lurist_Dress_The_Abdomen_Legs_and_Feet.md": {
+    "Peoples/Zanori.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 1710,
+      "wordCount": 416,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 5.7,
-      "characterCount": 10014,
-      "nonWhitespaceCharacterCount": 8181,
-      "newlineCount": 73,
-      "readingTimeInMinutes": 6.452830188679245,
-      "linkCount": 0,
+      "pageCount": 1.3866666666666667,
+      "characterCount": 2596,
+      "nonWhitespaceCharacterCount": 2166,
+      "newlineCount": 9,
+      "readingTimeInMinutes": 1.569811320754717,
+      "linkCount": 9,
       "embedCount": 0,
-      "aliases": [
-        "girdle",
-        "loincloth",
-        "belly-band",
-        "hose",
-        "rope sandal"
-      ],
-      "createdDate": 1795677784950,
-      "modifiedDate": 1795677784950,
-      "sizeInBytes": 10102,
+      "aliases": null,
+      "createdDate": 1795596382129,
+      "modifiedDate": 1795596382129,
+      "sizeInBytes": 2596,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 5.7,
-        "wordCount": 1710,
-        "characterCount": 10014,
-        "nonWhitespaceCharacterCount": 8181,
-        "newlineCount": 73
+        "pageCount": 1.3866666666666667,
+        "wordCount": 416,
+        "characterCount": 2596,
+        "nonWhitespaceCharacterCount": 2166,
+        "newlineCount": 9
+      }
+    },
+    "Peoples/Humankind.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 3611,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 12.036666666666667,
+      "characterCount": 23880,
+      "nonWhitespaceCharacterCount": 19913,
+      "newlineCount": 202,
+      "readingTimeInMinutes": 13.626415094339622,
+      "linkCount": 2,
+      "embedCount": 0,
+      "aliases": [
+        "humans",
+        "human",
+        "Human",
+        "Humans",
+        "ethnicity",
+        "ethnicities"
+      ],
+      "createdDate": 1795596382128,
+      "modifiedDate": 1795606520637,
+      "sizeInBytes": 23988,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 12.036666666666667,
+        "wordCount": 3611,
+        "characterCount": 23880,
+        "nonWhitespaceCharacterCount": 19913,
+        "newlineCount": 202
       },
       "frontmatter": {
         "aliases": [
-          "girdle",
-          "loincloth",
-          "belly-band",
-          "hose",
-          "rope sandal"
+          "humans",
+          "human",
+          "Human",
+          "Humans",
+          "ethnicity",
+          "ethnicities"
         ]
       }
     },
@@ -923,6 +860,33 @@
         ]
       }
     },
+    "Peoples/Dvergr.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2995,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.983333333333333,
+      "characterCount": 18067,
+      "nonWhitespaceCharacterCount": 14923,
+      "newlineCount": 82,
+      "readingTimeInMinutes": 11.30188679245283,
+      "linkCount": 8,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382127,
+      "modifiedDate": 1795596382128,
+      "sizeInBytes": 18067,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.983333333333333,
+        "wordCount": 2995,
+        "characterCount": 18067,
+        "nonWhitespaceCharacterCount": 14923,
+        "newlineCount": 82
+      }
+    },
     "Peoples/Circulean Funerary Practice.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -969,77 +933,6 @@
           "fraction",
           "relic gem"
         ]
-      }
-    },
-    "Peoples/Humankind.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 3611,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 12.036666666666667,
-      "characterCount": 23880,
-      "nonWhitespaceCharacterCount": 19913,
-      "newlineCount": 202,
-      "readingTimeInMinutes": 13.626415094339622,
-      "linkCount": 2,
-      "embedCount": 0,
-      "aliases": [
-        "humans",
-        "human",
-        "Human",
-        "Humans",
-        "ethnicity",
-        "ethnicities"
-      ],
-      "createdDate": 1795596382128,
-      "modifiedDate": 1795606520637,
-      "sizeInBytes": 23988,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 12.036666666666667,
-        "wordCount": 3611,
-        "characterCount": 23880,
-        "nonWhitespaceCharacterCount": 19913,
-        "newlineCount": 202
-      },
-      "frontmatter": {
-        "aliases": [
-          "humans",
-          "human",
-          "Human",
-          "Humans",
-          "ethnicity",
-          "ethnicities"
-        ]
-      }
-    },
-    "Peoples/Zanori.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 416,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.3866666666666667,
-      "characterCount": 2596,
-      "nonWhitespaceCharacterCount": 2166,
-      "newlineCount": 9,
-      "readingTimeInMinutes": 1.569811320754717,
-      "linkCount": 9,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382129,
-      "modifiedDate": 1795596382129,
-      "sizeInBytes": 2596,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.3866666666666667,
-        "wordCount": 416,
-        "characterCount": 2596,
-        "nonWhitespaceCharacterCount": 2166,
-        "newlineCount": 9
       }
     },
     "Peoples/Beastkin.md": {
@@ -1100,31 +993,44 @@
         ]
       }
     },
-    "Peoples/Dvergr.md": {
+    "Peoples/Alvai/Sunkin.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 2995,
+      "wordCount": 1315,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 9.983333333333333,
-      "characterCount": 18067,
-      "nonWhitespaceCharacterCount": 14923,
-      "newlineCount": 82,
-      "readingTimeInMinutes": 11.30188679245283,
-      "linkCount": 8,
+      "pageCount": 4.383333333333334,
+      "characterCount": 8187,
+      "nonWhitespaceCharacterCount": 6828,
+      "newlineCount": 22,
+      "readingTimeInMinutes": 4.962264150943396,
+      "linkCount": 11,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382127,
-      "modifiedDate": 1795596382128,
-      "sizeInBytes": 18067,
+      "aliases": [
+        "Sunblood",
+        "Lionkin",
+        "Lion-Blood",
+        "Kin of the Sun Lion"
+      ],
+      "createdDate": 1795596382125,
+      "modifiedDate": 1795596382125,
+      "sizeInBytes": 8274,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 9.983333333333333,
-        "wordCount": 2995,
-        "characterCount": 18067,
-        "nonWhitespaceCharacterCount": 14923,
-        "newlineCount": 82
+        "pageCount": 4.383333333333334,
+        "wordCount": 1315,
+        "characterCount": 8187,
+        "nonWhitespaceCharacterCount": 6828,
+        "newlineCount": 22
+      },
+      "frontmatter": {
+        "aliases": [
+          "Sunblood",
+          "Lionkin",
+          "Lion-Blood",
+          "Kin of the Sun Lion"
+        ]
       }
     },
     "Peoples/Alvai/Starkin.md": {
@@ -1211,7 +1117,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 3.276666666666667,
-      "characterCount": 6098,
+      "characterCount": 6063,
       "nonWhitespaceCharacterCount": 5054,
       "newlineCount": 36,
       "readingTimeInMinutes": 3.709433962264151,
@@ -1224,8 +1130,8 @@
         "Fallen Kin"
       ],
       "createdDate": 1795596382123,
-      "modifiedDate": 1795596382124,
-      "sizeInBytes": 6179,
+      "modifiedDate": 1798035433316,
+      "sizeInBytes": 6138,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 3.276666666666667,
@@ -1243,46 +1149,6 @@
         ]
       }
     },
-    "Peoples/Alvai/Sunkin.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1315,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.383333333333334,
-      "characterCount": 8187,
-      "nonWhitespaceCharacterCount": 6828,
-      "newlineCount": 22,
-      "readingTimeInMinutes": 4.962264150943396,
-      "linkCount": 11,
-      "embedCount": 0,
-      "aliases": [
-        "Sunblood",
-        "Lionkin",
-        "Lion-Blood",
-        "Kin of the Sun Lion"
-      ],
-      "createdDate": 1795596382125,
-      "modifiedDate": 1795596382125,
-      "sizeInBytes": 8274,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.383333333333334,
-        "wordCount": 1315,
-        "characterCount": 8187,
-        "nonWhitespaceCharacterCount": 6828,
-        "newlineCount": 22
-      },
-      "frontmatter": {
-        "aliases": [
-          "Sunblood",
-          "Lionkin",
-          "Lion-Blood",
-          "Kin of the Sun Lion"
-        ]
-      }
-    },
     "Peoples/Alvai/Alvai.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -1291,7 +1157,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 1.1666666666666667,
-      "characterCount": 2111,
+      "characterCount": 2101,
       "nonWhitespaceCharacterCount": 1740,
       "newlineCount": 11,
       "readingTimeInMinutes": 1.320754716981132,
@@ -1302,8 +1168,8 @@
         "The Kin"
       ],
       "createdDate": 1795596382123,
-      "modifiedDate": 1795596382123,
-      "sizeInBytes": 2154,
+      "modifiedDate": 1798035441493,
+      "sizeInBytes": 2140,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 1.1666666666666667,
@@ -1319,18 +1185,108 @@
         ]
       }
     },
+    "notes/Likely Settings and Characters per Age.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 134,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.44666666666666666,
+      "characterCount": 1040,
+      "nonWhitespaceCharacterCount": 845,
+      "newlineCount": 46,
+      "readingTimeInMinutes": 0.5056603773584906,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382167,
+      "modifiedDate": 1798039520799,
+      "sizeInBytes": 1040,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.44666666666666666,
+        "wordCount": 134,
+        "characterCount": 1085,
+        "nonWhitespaceCharacterCount": 845,
+        "newlineCount": 46
+      }
+    },
+    "notes/canon_decisions.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2350,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 7.833333333333333,
+      "characterCount": 15601,
+      "nonWhitespaceCharacterCount": 13170,
+      "newlineCount": 83,
+      "readingTimeInMinutes": 8.867924528301886,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382169,
+      "modifiedDate": 1798039485898,
+      "sizeInBytes": 15604,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 7.833333333333333,
+        "wordCount": 2350,
+        "characterCount": 15683,
+        "nonWhitespaceCharacterCount": 13170,
+        "newlineCount": 83
+      }
+    },
+    "Organisations/Vel Kiriya.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2497,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 8.323333333333334,
+      "characterCount": 15364,
+      "nonWhitespaceCharacterCount": 12830,
+      "newlineCount": 62,
+      "readingTimeInMinutes": 9.422641509433962,
+      "linkCount": 14,
+      "embedCount": 0,
+      "aliases": [
+        "Velkirian",
+        "King of Kings"
+      ],
+      "createdDate": 1795596382121,
+      "modifiedDate": 1798039481237,
+      "sizeInBytes": 15420,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 8.323333333333334,
+        "wordCount": 2497,
+        "characterCount": 15425,
+        "nonWhitespaceCharacterCount": 12830,
+        "newlineCount": 62
+      },
+      "frontmatter": {
+        "aliases": [
+          "Velkirian",
+          "King of Kings"
+        ]
+      }
+    },
     "Organisations/Varngard.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 3980,
+      "wordCount": 3335,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 13.266666666666667,
-      "characterCount": 25147,
-      "nonWhitespaceCharacterCount": 20951,
-      "newlineCount": 95,
-      "readingTimeInMinutes": 15.018867924528301,
+      "pageCount": 11.116666666666667,
+      "characterCount": 20807,
+      "nonWhitespaceCharacterCount": 17369,
+      "newlineCount": 90,
+      "readingTimeInMinutes": 12.584905660377359,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [
@@ -1339,8 +1295,8 @@
         "Myrholm"
       ],
       "createdDate": 1795596382121,
-      "modifiedDate": 1795606520635,
-      "sizeInBytes": 25227,
+      "modifiedDate": 1798039473401,
+      "sizeInBytes": 20882,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 13.266666666666667,
@@ -1365,7 +1321,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 8.973333333333333,
-      "characterCount": 16950,
+      "characterCount": 16839,
       "nonWhitespaceCharacterCount": 14048,
       "newlineCount": 112,
       "readingTimeInMinutes": 10.158490566037736,
@@ -1373,8 +1329,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382120,
-      "modifiedDate": 1795607769882,
-      "sizeInBytes": 16971,
+      "modifiedDate": 1798037646056,
+      "sizeInBytes": 16860,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 8.973333333333333,
@@ -1392,7 +1348,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 0.15,
-      "characterCount": 356,
+      "characterCount": 344,
       "nonWhitespaceCharacterCount": 293,
       "newlineCount": 13,
       "readingTimeInMinutes": 0.16981132075471697,
@@ -1400,8 +1356,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382119,
-      "modifiedDate": 1795596382119,
-      "sizeInBytes": 356,
+      "modifiedDate": 1798035456363,
+      "sizeInBytes": 344,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 0.15,
@@ -1409,159 +1365,6 @@
         "characterCount": 356,
         "nonWhitespaceCharacterCount": 293,
         "newlineCount": 13
-      }
-    },
-    "Organisations/Vel Kiriya.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2497,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 8.323333333333334,
-      "characterCount": 15425,
-      "nonWhitespaceCharacterCount": 12830,
-      "newlineCount": 62,
-      "readingTimeInMinutes": 9.422641509433962,
-      "linkCount": 14,
-      "embedCount": 0,
-      "aliases": [
-        "Velkirian",
-        "King of Kings"
-      ],
-      "createdDate": 1795596382121,
-      "modifiedDate": 1795606520636,
-      "sizeInBytes": 15485,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 8.323333333333334,
-        "wordCount": 2497,
-        "characterCount": 15425,
-        "nonWhitespaceCharacterCount": 12830,
-        "newlineCount": 62
-      },
-      "frontmatter": {
-        "aliases": [
-          "Velkirian",
-          "King of Kings"
-        ]
-      }
-    },
-    "Organisations/Karsova.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 522,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.74,
-      "characterCount": 3143,
-      "nonWhitespaceCharacterCount": 2605,
-      "newlineCount": 11,
-      "readingTimeInMinutes": 1.969811320754717,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 3143,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.74,
-        "wordCount": 522,
-        "characterCount": 3143,
-        "nonWhitespaceCharacterCount": 2605,
-        "newlineCount": 11
-      }
-    },
-    "Organisations/Lurist organisations/Eternal Dominion.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2048,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 6.826666666666667,
-      "characterCount": 12772,
-      "nonWhitespaceCharacterCount": 10614,
-      "newlineCount": 69,
-      "readingTimeInMinutes": 7.728301886792453,
-      "linkCount": 18,
-      "embedCount": 0,
-      "aliases": [
-        "Dominion",
-        "crusader",
-        "Church Militant",
-        "crusaders",
-        "Theocracy of Eternal Dominion",
-        "Theocracy of the Eternal Dominion"
-      ],
-      "createdDate": 1795596382117,
-      "modifiedDate": 1795606520634,
-      "sizeInBytes": 13024,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 6.826666666666667,
-        "wordCount": 2048,
-        "characterCount": 12772,
-        "nonWhitespaceCharacterCount": 10614,
-        "newlineCount": 69
-      },
-      "frontmatter": {
-        "tags": [
-          "geopolitical",
-          "organisation",
-          "an-suur",
-          "rimec-suur",
-          "lavion",
-          "lurism"
-        ],
-        "aliases": [
-          "Dominion",
-          "crusader",
-          "Church Militant",
-          "crusaders",
-          "Theocracy of Eternal Dominion",
-          "Theocracy of the Eternal Dominion"
-        ]
-      }
-    },
-    "Organisations/Lurist organisations/Concordianism.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2775,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 9.25,
-      "characterCount": 17063,
-      "nonWhitespaceCharacterCount": 14226,
-      "newlineCount": 28,
-      "readingTimeInMinutes": 10.471698113207546,
-      "linkCount": 4,
-      "embedCount": 0,
-      "aliases": [
-        "Concordian",
-        "Concordianist",
-        "Church of the West"
-      ],
-      "createdDate": 1795596382116,
-      "modifiedDate": 1795729391359,
-      "sizeInBytes": 17140,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 9.25,
-        "wordCount": 2775,
-        "characterCount": 17063,
-        "nonWhitespaceCharacterCount": 14226,
-        "newlineCount": 28
-      },
-      "frontmatter": {
-        "aliases": [
-          "Concordian",
-          "Concordianist",
-          "Church of the West"
-        ]
       }
     },
     "Organisations/Lurist organisations/Lurist Theological Currents.md": {
@@ -1618,6 +1421,58 @@
         "newlineCount": 9
       }
     },
+    "Organisations/Lurist organisations/Eternal Dominion.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2048,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 6.826666666666667,
+      "characterCount": 12772,
+      "nonWhitespaceCharacterCount": 10614,
+      "newlineCount": 69,
+      "readingTimeInMinutes": 7.728301886792453,
+      "linkCount": 18,
+      "embedCount": 0,
+      "aliases": [
+        "Dominion",
+        "crusader",
+        "Church Militant",
+        "crusaders",
+        "Theocracy of Eternal Dominion",
+        "Theocracy of the Eternal Dominion"
+      ],
+      "createdDate": 1795596382117,
+      "modifiedDate": 1795606520634,
+      "sizeInBytes": 13024,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 6.826666666666667,
+        "wordCount": 2048,
+        "characterCount": 12772,
+        "nonWhitespaceCharacterCount": 10614,
+        "newlineCount": 69
+      },
+      "frontmatter": {
+        "tags": [
+          "geopolitical",
+          "organisation",
+          "an-suur",
+          "rimec-suur",
+          "lavion",
+          "lurism"
+        ],
+        "aliases": [
+          "Dominion",
+          "crusader",
+          "Church Militant",
+          "crusaders",
+          "Theocracy of Eternal Dominion",
+          "Theocracy of the Eternal Dominion"
+        ]
+      }
+    },
     "Organisations/Lurist organisations/Eastern Rite.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -1653,6 +1508,44 @@
           "Kharunite",
           "Kharunites",
           "Velkirian Rite"
+        ]
+      }
+    },
+    "Organisations/Lurist organisations/Concordianism.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2775,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.25,
+      "characterCount": 17063,
+      "nonWhitespaceCharacterCount": 14226,
+      "newlineCount": 28,
+      "readingTimeInMinutes": 10.471698113207546,
+      "linkCount": 4,
+      "embedCount": 0,
+      "aliases": [
+        "Concordian",
+        "Concordianist",
+        "Church of the West"
+      ],
+      "createdDate": 1795596382116,
+      "modifiedDate": 1795729391359,
+      "sizeInBytes": 17140,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.25,
+        "wordCount": 2775,
+        "characterCount": 17063,
+        "nonWhitespaceCharacterCount": 14226,
+        "newlineCount": 28
+      },
+      "frontmatter": {
+        "aliases": [
+          "Concordian",
+          "Concordianist",
+          "Church of the West"
         ]
       }
     },
@@ -1764,7 +1657,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 2.5633333333333335,
-      "characterCount": 5512,
+      "characterCount": 5382,
       "nonWhitespaceCharacterCount": 4561,
       "newlineCount": 131,
       "readingTimeInMinutes": 2.90188679245283,
@@ -1772,8 +1665,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382114,
-      "modifiedDate": 1795606520631,
-      "sizeInBytes": 5513,
+      "modifiedDate": 1798036926052,
+      "sizeInBytes": 5383,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 2.5633333333333335,
@@ -1826,39 +1719,66 @@
         ]
       }
     },
-    "Organisations/Lavion and its Vassals/Balboa.md": {
+    "Organisations/Lavion and its Vassals/Precedence in the Kingdom of Lavion, 15th C.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 5809,
+      "wordCount": 642,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 19.363333333333333,
-      "characterCount": 35524,
-      "nonWhitespaceCharacterCount": 29510,
-      "newlineCount": 104,
-      "readingTimeInMinutes": 21.920754716981133,
+      "pageCount": 2.14,
+      "characterCount": 5144,
+      "nonWhitespaceCharacterCount": 4030,
+      "newlineCount": 132,
+      "readingTimeInMinutes": 2.422641509433962,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [
-        "Balboa",
-        "Principality of Balboa"
-      ],
+      "aliases": null,
       "createdDate": 1795596382098,
-      "modifiedDate": 1795607769880,
-      "sizeInBytes": 35588,
+      "modifiedDate": 1798036844950,
+      "sizeInBytes": 5246,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 19.363333333333333,
-        "wordCount": 5809,
-        "characterCount": 35524,
-        "nonWhitespaceCharacterCount": 29510,
-        "newlineCount": 104
+        "pageCount": 2.19,
+        "wordCount": 657,
+        "characterCount": 5362,
+        "nonWhitespaceCharacterCount": 4102,
+        "newlineCount": 132
+      }
+    },
+    "Organisations/Lavion and its Vassals/Kingdom of Lavion.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 445,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.4833333333333334,
+      "characterCount": 2956,
+      "nonWhitespaceCharacterCount": 2505,
+      "newlineCount": 8,
+      "readingTimeInMinutes": 1.679245283018868,
+      "linkCount": 9,
+      "embedCount": 0,
+      "aliases": [
+        "Lavion",
+        "the realm"
+      ],
+      "createdDate": 1795596382098,
+      "modifiedDate": 1798036598480,
+      "sizeInBytes": 2997,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.4833333333333334,
+        "wordCount": 445,
+        "characterCount": 2963,
+        "nonWhitespaceCharacterCount": 2505,
+        "newlineCount": 8
       },
       "frontmatter": {
         "aliases": [
-          "Balboa",
-          "Principality of Balboa"
+          "Lavion",
+          "the realm"
         ]
       }
     },
@@ -1904,67 +1824,67 @@
         ]
       }
     },
-    "Organisations/Lavion and its Vassals/Kingdom of Lavion.md": {
+    "Organisations/Lavion and its Vassals/Balboa.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 445,
+      "wordCount": 5632,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 1.4833333333333334,
-      "characterCount": 2963,
-      "nonWhitespaceCharacterCount": 2505,
-      "newlineCount": 8,
-      "readingTimeInMinutes": 1.679245283018868,
-      "linkCount": 9,
+      "pageCount": 18.773333333333333,
+      "characterCount": 34336,
+      "nonWhitespaceCharacterCount": 28606,
+      "newlineCount": 104,
+      "readingTimeInMinutes": 21.252830188679244,
+      "linkCount": 0,
       "embedCount": 0,
       "aliases": [
-        "Lavion",
-        "the realm"
+        "Balboa",
+        "Principality of Balboa"
       ],
       "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 3008,
+      "modifiedDate": 1798036475585,
+      "sizeInBytes": 34393,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 1.4833333333333334,
-        "wordCount": 445,
-        "characterCount": 2963,
-        "nonWhitespaceCharacterCount": 2505,
-        "newlineCount": 8
+        "pageCount": 19.363333333333333,
+        "wordCount": 5809,
+        "characterCount": 35524,
+        "nonWhitespaceCharacterCount": 29510,
+        "newlineCount": 104
       },
       "frontmatter": {
         "aliases": [
-          "Lavion",
-          "the realm"
+          "Balboa",
+          "Principality of Balboa"
         ]
       }
     },
-    "Organisations/Lavion and its Vassals/Precedence in the Kingdom of Lavion, 15th C.md": {
+    "Organisations/Karsova.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 657,
+      "wordCount": 522,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 2.19,
-      "characterCount": 5362,
-      "nonWhitespaceCharacterCount": 4102,
-      "newlineCount": 132,
-      "readingTimeInMinutes": 2.479245283018868,
+      "pageCount": 1.74,
+      "characterCount": 3133,
+      "nonWhitespaceCharacterCount": 2605,
+      "newlineCount": 11,
+      "readingTimeInMinutes": 1.969811320754717,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 5464,
+      "modifiedDate": 1798037643831,
+      "sizeInBytes": 3133,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 2.19,
-        "wordCount": 657,
-        "characterCount": 5362,
-        "nonWhitespaceCharacterCount": 4102,
-        "newlineCount": 132
+        "pageCount": 1.74,
+        "wordCount": 522,
+        "characterCount": 3143,
+        "nonWhitespaceCharacterCount": 2605,
+        "newlineCount": 11
       }
     },
     "Organisations/Families & Houses/Suurial.md": {
@@ -1975,7 +1895,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 0.27,
-      "characterCount": 566,
+      "characterCount": 558,
       "nonWhitespaceCharacterCount": 468,
       "newlineCount": 9,
       "readingTimeInMinutes": 0.30566037735849055,
@@ -1983,8 +1903,8 @@
       "embedCount": 1,
       "aliases": null,
       "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 651,
+      "modifiedDate": 1798036977875,
+      "sizeInBytes": 636,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 0.27,
@@ -2011,7 +1931,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 2.066666666666667,
-      "characterCount": 4387,
+      "characterCount": 4337,
       "nonWhitespaceCharacterCount": 3616,
       "newlineCount": 51,
       "readingTimeInMinutes": 2.339622641509434,
@@ -2024,8 +1944,8 @@
         "Princely House"
       ],
       "createdDate": 1795596382098,
-      "modifiedDate": 1795606520626,
-      "sizeInBytes": 4578,
+      "modifiedDate": 1798036953723,
+      "sizeInBytes": 4516,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 2.066666666666667,
@@ -2058,8 +1978,8 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 7.006666666666667,
-      "characterCount": 13183,
-      "nonWhitespaceCharacterCount": 11028,
+      "characterCount": 13154,
+      "nonWhitespaceCharacterCount": 11032,
       "newlineCount": 33,
       "readingTimeInMinutes": 7.932075471698113,
       "linkCount": 1,
@@ -2071,8 +1991,8 @@
         "Lavienese Dynasty"
       ],
       "createdDate": 1795596382098,
-      "modifiedDate": 1795606520624,
-      "sizeInBytes": 13399,
+      "modifiedDate": 1798036963092,
+      "sizeInBytes": 13359,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 7.006666666666667,
@@ -2096,56 +2016,24 @@
         ]
       }
     },
-    "Organisations/Beniotti.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 3116,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 10.386666666666667,
-      "characterCount": 19233,
-      "nonWhitespaceCharacterCount": 15967,
-      "newlineCount": 90,
-      "readingTimeInMinutes": 11.758490566037736,
-      "linkCount": 9,
-      "embedCount": 1,
-      "aliases": null,
-      "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 19266,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 10.386666666666667,
-        "wordCount": 3116,
-        "characterCount": 19233,
-        "nonWhitespaceCharacterCount": 15967,
-        "newlineCount": 90
-      },
-      "frontmatter": {
-        "tags": [
-          "geopolitical"
-        ]
-      }
-    },
     "Organisations/Commonwealth of Principalities/List of the Principalities.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 275,
+      "wordCount": 268,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.9166666666666666,
-      "characterCount": 2178,
-      "nonWhitespaceCharacterCount": 1706,
+      "pageCount": 0.8933333333333333,
+      "characterCount": 2069,
+      "nonWhitespaceCharacterCount": 1668,
       "newlineCount": 65,
-      "readingTimeInMinutes": 1.0377358490566038,
+      "readingTimeInMinutes": 1.0113207547169811,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 2230,
+      "modifiedDate": 1798024729656,
+      "sizeInBytes": 2121,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 0.9166666666666666,
@@ -2159,14 +2047,14 @@
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 5063,
+      "wordCount": 4306,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 16.876666666666665,
-      "characterCount": 31310,
-      "nonWhitespaceCharacterCount": 26026,
-      "newlineCount": 93,
-      "readingTimeInMinutes": 19.10566037735849,
+      "pageCount": 14.353333333333333,
+      "characterCount": 26643,
+      "nonWhitespaceCharacterCount": 22228,
+      "newlineCount": 81,
+      "readingTimeInMinutes": 16.249056603773585,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [
@@ -2178,8 +2066,8 @@
         "Commonweal of Princes"
       ],
       "createdDate": 1795596382098,
-      "modifiedDate": 1795729391347,
-      "sizeInBytes": 31518,
+      "modifiedDate": 1798024165588,
+      "sizeInBytes": 26843,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 16.876666666666665,
@@ -2199,6 +2087,38 @@
         ]
       }
     },
+    "Organisations/Beniotti.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 3124,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 10.413333333333334,
+      "characterCount": 19185,
+      "nonWhitespaceCharacterCount": 16000,
+      "newlineCount": 90,
+      "readingTimeInMinutes": 11.788679245283019,
+      "linkCount": 9,
+      "embedCount": 1,
+      "aliases": null,
+      "createdDate": 1795596382098,
+      "modifiedDate": 1798037607775,
+      "sizeInBytes": 19215,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 10.386666666666667,
+        "wordCount": 3116,
+        "characterCount": 19233,
+        "nonWhitespaceCharacterCount": 15967,
+        "newlineCount": 90
+      },
+      "frontmatter": {
+        "tags": [
+          "geopolitical"
+        ]
+      }
+    },
     "Organisations/Ancients/Sorceror-King.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -2207,7 +2127,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 2.9633333333333334,
-      "characterCount": 5817,
+      "characterCount": 5788,
       "nonWhitespaceCharacterCount": 4868,
       "newlineCount": 30,
       "readingTimeInMinutes": 3.3547169811320754,
@@ -2218,8 +2138,8 @@
         "Rivian Epoch"
       ],
       "createdDate": 1795596382098,
-      "modifiedDate": 1795607769878,
-      "sizeInBytes": 5888,
+      "modifiedDate": 1798034710216,
+      "sizeInBytes": 5855,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 2.9633333333333334,
@@ -2239,20 +2159,20 @@
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 5215,
+      "wordCount": 4995,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 17.383333333333333,
-      "characterCount": 33432,
-      "nonWhitespaceCharacterCount": 28001,
-      "newlineCount": 98,
-      "readingTimeInMinutes": 19.67924528301887,
+      "pageCount": 16.65,
+      "characterCount": 31805,
+      "nonWhitespaceCharacterCount": 26698,
+      "newlineCount": 92,
+      "readingTimeInMinutes": 18.849056603773583,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596382098,
-      "modifiedDate": 1795607769877,
-      "sizeInBytes": 33432,
+      "modifiedDate": 1798034680999,
+      "sizeInBytes": 31805,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 17.383333333333333,
@@ -2270,7 +2190,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 4.18,
-      "characterCount": 8434,
+      "characterCount": 8406,
       "nonWhitespaceCharacterCount": 7122,
       "newlineCount": 29,
       "readingTimeInMinutes": 4.7320754716981135,
@@ -2284,8 +2204,8 @@
         "Remea"
       ],
       "createdDate": 1795596382098,
-      "modifiedDate": 1795607769878,
-      "sizeInBytes": 8600,
+      "modifiedDate": 1798034693238,
+      "sizeInBytes": 8559,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 4.18,
@@ -2309,87 +2229,6 @@
           "Remean",
           "Remea"
         ]
-      }
-    },
-    "notes/To Dos.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 22,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.07333333333333333,
-      "characterCount": 192,
-      "nonWhitespaceCharacterCount": 147,
-      "newlineCount": 5,
-      "readingTimeInMinutes": 0.0830188679245283,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382168,
-      "modifiedDate": 1795596382168,
-      "sizeInBytes": 192,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.07333333333333333,
-        "wordCount": 22,
-        "characterCount": 192,
-        "nonWhitespaceCharacterCount": 147,
-        "newlineCount": 5
-      }
-    },
-    "notes/Likely Settings and Characters per Age.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 134,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.44666666666666666,
-      "characterCount": 1085,
-      "nonWhitespaceCharacterCount": 845,
-      "newlineCount": 46,
-      "readingTimeInMinutes": 0.5056603773584906,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382167,
-      "modifiedDate": 1795596382167,
-      "sizeInBytes": 1085,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.44666666666666666,
-        "wordCount": 134,
-        "characterCount": 1085,
-        "nonWhitespaceCharacterCount": 845,
-        "newlineCount": 46
-      }
-    },
-    "notes/canon_decisions.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2350,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 7.833333333333333,
-      "characterCount": 15683,
-      "nonWhitespaceCharacterCount": 13170,
-      "newlineCount": 83,
-      "readingTimeInMinutes": 8.867924528301886,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382169,
-      "modifiedDate": 1795607769887,
-      "sizeInBytes": 15686,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 7.833333333333333,
-        "wordCount": 2350,
-        "characterCount": 15683,
-        "nonWhitespaceCharacterCount": 13170,
-        "newlineCount": 83
       }
     },
     "Minor Notes.md": {
@@ -2419,142 +2258,7 @@
         "newlineCount": 5
       }
     },
-    "Media/Notes of Orthobastimus.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 486,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.62,
-      "characterCount": 3606,
-      "nonWhitespaceCharacterCount": 2972,
-      "newlineCount": 68,
-      "readingTimeInMinutes": 1.8339622641509434,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381948,
-      "modifiedDate": 1795596381948,
-      "sizeInBytes": 3626,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.62,
-        "wordCount": 486,
-        "characterCount": 3606,
-        "nonWhitespaceCharacterCount": 2972,
-        "newlineCount": 68
-      }
-    },
-    "Media/Wages in 1420.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1932,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 6.44,
-      "characterCount": 12092,
-      "nonWhitespaceCharacterCount": 10047,
-      "newlineCount": 64,
-      "readingTimeInMinutes": 7.290566037735849,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 12222,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 6.44,
-        "wordCount": 1932,
-        "characterCount": 12092,
-        "nonWhitespaceCharacterCount": 10047,
-        "newlineCount": 64
-      }
-    },
-    "Media/Travel on a 1420s Pontoon Liner.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1506,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 5.02,
-      "characterCount": 8650,
-      "nonWhitespaceCharacterCount": 7092,
-      "newlineCount": 27,
-      "readingTimeInMinutes": 5.683018867924528,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382098,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 8650,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 5.02,
-        "wordCount": 1506,
-        "characterCount": 8650,
-        "nonWhitespaceCharacterCount": 7092,
-        "newlineCount": 27
-      }
-    },
-    "Media/Profanity in Lavion.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 763,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 2.5433333333333334,
-      "characterCount": 5401,
-      "nonWhitespaceCharacterCount": 4217,
-      "newlineCount": 112,
-      "readingTimeInMinutes": 2.879245283018868,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596382097,
-      "modifiedDate": 1795596382098,
-      "sizeInBytes": 5412,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 2.5433333333333334,
-        "wordCount": 763,
-        "characterCount": 5401,
-        "nonWhitespaceCharacterCount": 4217,
-        "newlineCount": 112
-      }
-    },
-    "Media/How the Wind was Caged.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1413,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.71,
-      "characterCount": 7676,
-      "nonWhitespaceCharacterCount": 6219,
-      "newlineCount": 27,
-      "readingTimeInMinutes": 5.332075471698113,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381948,
-      "modifiedDate": 1795596381948,
-      "sizeInBytes": 7687,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.71,
-        "wordCount": 1413,
-        "characterCount": 7676,
-        "nonWhitespaceCharacterCount": 6219,
-        "newlineCount": 27
-      }
-    },
-    "Media/Other Images/Dancer in Rain-Portrait.png": {
+    "Media/Crests and Heraldry/One is Three is Six is All.png": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -2569,9 +2273,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1795596382008,
-      "modifiedDate": 1795596382008,
-      "sizeInBytes": 5883714,
+      "createdDate": 1795596381908,
+      "modifiedDate": 1795596381923,
+      "sizeInBytes": 2039017,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -2579,276 +2283,6 @@
         "characterCount": 0,
         "nonWhitespaceCharacterCount": 0,
         "newlineCount": 0
-      }
-    },
-    "Media/Other Images/Woodwose-Portrait.png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382086,
-      "modifiedDate": 1795596382097,
-      "sizeInBytes": 6521129,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Media/Other Images/Cinder King-Portrait.png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596381992,
-      "modifiedDate": 1795596381992,
-      "sizeInBytes": 4888343,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Media/Other Images/Stormbrow-Portrait.png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382061,
-      "modifiedDate": 1795596382061,
-      "sizeInBytes": 4810435,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Media/Other Images/Ice Heart-Portrait.png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596382033,
-      "modifiedDate": 1795596382033,
-      "sizeInBytes": 4822338,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Media/Other Images/Anvil of the Earth-Portrait.png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596381961,
-      "modifiedDate": 1795596381961,
-      "sizeInBytes": 4679442,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Media/Of the Remean Legion.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 358,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.1933333333333334,
-      "characterCount": 2065,
-      "nonWhitespaceCharacterCount": 1688,
-      "newlineCount": 11,
-      "readingTimeInMinutes": 1.350943396226415,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381948,
-      "modifiedDate": 1795596381948,
-      "sizeInBytes": 2066,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.1933333333333334,
-        "wordCount": 358,
-        "characterCount": 2065,
-        "nonWhitespaceCharacterCount": 1688,
-        "newlineCount": 11
-      }
-    },
-    "Media/On Lurism/On the Origins of Saintly Sculpture.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 339,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.13,
-      "characterCount": 2247,
-      "nonWhitespaceCharacterCount": 1871,
-      "newlineCount": 23,
-      "readingTimeInMinutes": 1.2792452830188679,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381948,
-      "modifiedDate": 1795596381948,
-      "sizeInBytes": 2249,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.13,
-        "wordCount": 339,
-        "characterCount": 2247,
-        "nonWhitespaceCharacterCount": 1871,
-        "newlineCount": 23
-      }
-    },
-    "Media/On Lurism/Fragmenta Ignis.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 701,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 2.3366666666666664,
-      "characterCount": 4064,
-      "nonWhitespaceCharacterCount": 3228,
-      "newlineCount": 79,
-      "readingTimeInMinutes": 2.6452830188679246,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381948,
-      "modifiedDate": 1795596381948,
-      "sizeInBytes": 4072,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 2.3366666666666664,
-        "wordCount": 701,
-        "characterCount": 4064,
-        "nonWhitespaceCharacterCount": 3228,
-        "newlineCount": 79
-      }
-    },
-    "Media/On Lurism/Threefold Image.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 544,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.8133333333333332,
-      "characterCount": 3613,
-      "nonWhitespaceCharacterCount": 2951,
-      "newlineCount": 64,
-      "readingTimeInMinutes": 2.0528301886792453,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381948,
-      "modifiedDate": 1795596381948,
-      "sizeInBytes": 3621,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.8133333333333332,
-        "wordCount": 544,
-        "characterCount": 3613,
-        "nonWhitespaceCharacterCount": 2951,
-        "newlineCount": 64
-      }
-    },
-    "Media/Fall of Reme.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1743,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 5.81,
-      "characterCount": 10009,
-      "nonWhitespaceCharacterCount": 8211,
-      "newlineCount": 31,
-      "readingTimeInMinutes": 6.577358490566038,
-      "linkCount": 3,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381933,
-      "modifiedDate": 1795607769875,
-      "sizeInBytes": 10009,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 5.81,
-        "wordCount": 1743,
-        "characterCount": 10009,
-        "nonWhitespaceCharacterCount": 8211,
-        "newlineCount": 31
       }
     },
     "Media/Crests and Heraldry/crest Remean Empire.png": {
@@ -2905,7 +2339,7 @@
         "newlineCount": 0
       }
     },
-    "Media/Crests and Heraldry/One is Three is Six is All.png": {
+    "Media/Crests and Heraldry/crest House Suurial.png": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -2920,9 +2354,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1795596381908,
-      "modifiedDate": 1795596381923,
-      "sizeInBytes": 2039017,
+      "createdDate": 1795596381933,
+      "modifiedDate": 1795596381933,
+      "sizeInBytes": 267545,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -2986,33 +2420,6 @@
         "newlineCount": 0
       }
     },
-    "Media/Crests and Heraldry/crest House Suurial.png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596381933,
-      "modifiedDate": 1795596381933,
-      "sizeInBytes": 267545,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
     "Media/Crests and Heraldry/crest House de Barbarigo.png": {
       "isCountable": false,
       "targetNodeType": "file",
@@ -3031,33 +2438,6 @@
       "createdDate": 1795596381933,
       "modifiedDate": 1795596381933,
       "sizeInBytes": 265239,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Media/Crests and Heraldry/Balboa (principality).png": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1795596381908,
-      "modifiedDate": 1795596381908,
-      "sizeInBytes": 545757,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -3094,7 +2474,7 @@
         "newlineCount": 0
       }
     },
-    "Media/Crests and Heraldry/Balboa (city).png": {
+    "Media/Crests and Heraldry/crest Archduchy of Beniotti.png": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -3109,9 +2489,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1795596381892,
-      "modifiedDate": 1795596381892,
-      "sizeInBytes": 378702,
+      "createdDate": 1795596381923,
+      "modifiedDate": 1795596381923,
+      "sizeInBytes": 90625,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -3148,7 +2528,7 @@
         "newlineCount": 0
       }
     },
-    "Media/Crests and Heraldry/crest Archduchy of Beniotti.png": {
+    "Media/Crests and Heraldry/Balboa (principality).png": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -3163,9 +2543,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1795596381923,
-      "modifiedDate": 1795596381923,
-      "sizeInBytes": 90625,
+      "createdDate": 1795596381908,
+      "modifiedDate": 1795596381908,
+      "sizeInBytes": 545757,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -3175,40 +2555,463 @@
         "newlineCount": 0
       }
     },
-    "Material Reality/Arlosian Dozenal.md": {
+    "Media/Crests and Heraldry/Balboa (city).png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596381892,
+      "modifiedDate": 1795596381892,
+      "sizeInBytes": 378702,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/Wages in 1420.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 1775,
+      "wordCount": 1945,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 5.916666666666667,
-      "characterCount": 12591,
-      "nonWhitespaceCharacterCount": 10492,
-      "newlineCount": 100,
-      "readingTimeInMinutes": 6.69811320754717,
-      "linkCount": 13,
+      "pageCount": 6.483333333333333,
+      "characterCount": 12098,
+      "nonWhitespaceCharacterCount": 10103,
+      "newlineCount": 64,
+      "readingTimeInMinutes": 7.339622641509434,
+      "linkCount": 0,
       "embedCount": 0,
-      "aliases": [
-        "dozenal",
-        "duodecimal"
-      ],
-      "createdDate": 1795596381876,
-      "modifiedDate": 1795606520620,
-      "sizeInBytes": 12848,
+      "aliases": null,
+      "createdDate": 1795596382098,
+      "modifiedDate": 1798029301298,
+      "sizeInBytes": 12228,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 5.916666666666667,
-        "wordCount": 1775,
-        "characterCount": 12591,
-        "nonWhitespaceCharacterCount": 10492,
-        "newlineCount": 100
-      },
-      "frontmatter": {
-        "aliases": [
-          "dozenal",
-          "duodecimal"
-        ]
+        "pageCount": 6.44,
+        "wordCount": 1932,
+        "characterCount": 12092,
+        "nonWhitespaceCharacterCount": 10047,
+        "newlineCount": 64
+      }
+    },
+    "Media/Travel on a 1420s Pontoon Liner.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1506,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.02,
+      "characterCount": 8650,
+      "nonWhitespaceCharacterCount": 7092,
+      "newlineCount": 27,
+      "readingTimeInMinutes": 5.683018867924528,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382098,
+      "modifiedDate": 1795596382098,
+      "sizeInBytes": 8650,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.02,
+        "wordCount": 1506,
+        "characterCount": 8650,
+        "nonWhitespaceCharacterCount": 7092,
+        "newlineCount": 27
+      }
+    },
+    "Media/Profanity in Lavion.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 763,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.5433333333333334,
+      "characterCount": 5401,
+      "nonWhitespaceCharacterCount": 4217,
+      "newlineCount": 112,
+      "readingTimeInMinutes": 2.879245283018868,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596382097,
+      "modifiedDate": 1795596382098,
+      "sizeInBytes": 5412,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 2.5433333333333334,
+        "wordCount": 763,
+        "characterCount": 5401,
+        "nonWhitespaceCharacterCount": 4217,
+        "newlineCount": 112
+      }
+    },
+    "Media/Other Images/Woodwose-Portrait.png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382086,
+      "modifiedDate": 1795596382097,
+      "sizeInBytes": 6521129,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/Other Images/Stormbrow-Portrait.png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382061,
+      "modifiedDate": 1795596382061,
+      "sizeInBytes": 4810435,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/Other Images/Ice Heart-Portrait.png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382033,
+      "modifiedDate": 1795596382033,
+      "sizeInBytes": 4822338,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/Other Images/Dancer in Rain-Portrait.png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596382008,
+      "modifiedDate": 1795596382008,
+      "sizeInBytes": 5883714,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/Other Images/Cinder King-Portrait.png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596381992,
+      "modifiedDate": 1795596381992,
+      "sizeInBytes": 4888343,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/Other Images/Anvil of the Earth-Portrait.png": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1795596381961,
+      "modifiedDate": 1795596381961,
+      "sizeInBytes": 4679442,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Media/On Lurism/Threefold Image.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 544,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.8133333333333332,
+      "characterCount": 3613,
+      "nonWhitespaceCharacterCount": 2951,
+      "newlineCount": 64,
+      "readingTimeInMinutes": 2.0528301886792453,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381948,
+      "modifiedDate": 1795596381948,
+      "sizeInBytes": 3621,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.8133333333333332,
+        "wordCount": 544,
+        "characterCount": 3613,
+        "nonWhitespaceCharacterCount": 2951,
+        "newlineCount": 64
+      }
+    },
+    "Media/On Lurism/On the Origins of Saintly Sculpture.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 339,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.13,
+      "characterCount": 2247,
+      "nonWhitespaceCharacterCount": 1871,
+      "newlineCount": 23,
+      "readingTimeInMinutes": 1.2792452830188679,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381948,
+      "modifiedDate": 1795596381948,
+      "sizeInBytes": 2249,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.13,
+        "wordCount": 339,
+        "characterCount": 2247,
+        "nonWhitespaceCharacterCount": 1871,
+        "newlineCount": 23
+      }
+    },
+    "Media/On Lurism/Fragmenta Ignis.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 701,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.3366666666666664,
+      "characterCount": 4064,
+      "nonWhitespaceCharacterCount": 3228,
+      "newlineCount": 79,
+      "readingTimeInMinutes": 2.6452830188679246,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381948,
+      "modifiedDate": 1795596381948,
+      "sizeInBytes": 4072,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 2.3366666666666664,
+        "wordCount": 701,
+        "characterCount": 4064,
+        "nonWhitespaceCharacterCount": 3228,
+        "newlineCount": 79
+      }
+    },
+    "Media/Of the Remean Legion.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 358,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.1933333333333334,
+      "characterCount": 2065,
+      "nonWhitespaceCharacterCount": 1688,
+      "newlineCount": 11,
+      "readingTimeInMinutes": 1.350943396226415,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381948,
+      "modifiedDate": 1795596381948,
+      "sizeInBytes": 2066,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.1933333333333334,
+        "wordCount": 358,
+        "characterCount": 2065,
+        "nonWhitespaceCharacterCount": 1688,
+        "newlineCount": 11
+      }
+    },
+    "Media/Notes of Orthobastimus.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 486,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.62,
+      "characterCount": 3606,
+      "nonWhitespaceCharacterCount": 2972,
+      "newlineCount": 68,
+      "readingTimeInMinutes": 1.8339622641509434,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381948,
+      "modifiedDate": 1795596381948,
+      "sizeInBytes": 3626,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.62,
+        "wordCount": 486,
+        "characterCount": 3606,
+        "nonWhitespaceCharacterCount": 2972,
+        "newlineCount": 68
+      }
+    },
+    "Media/How the Wind was Caged.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1413,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.71,
+      "characterCount": 7676,
+      "nonWhitespaceCharacterCount": 6219,
+      "newlineCount": 27,
+      "readingTimeInMinutes": 5.332075471698113,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381948,
+      "modifiedDate": 1795596381948,
+      "sizeInBytes": 7687,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.71,
+        "wordCount": 1413,
+        "characterCount": 7676,
+        "nonWhitespaceCharacterCount": 6219,
+        "newlineCount": 27
+      }
+    },
+    "Media/Fall of Reme.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1735,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.783333333333333,
+      "characterCount": 9936,
+      "nonWhitespaceCharacterCount": 8176,
+      "newlineCount": 31,
+      "readingTimeInMinutes": 6.547169811320755,
+      "linkCount": 3,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381933,
+      "modifiedDate": 1798031698435,
+      "sizeInBytes": 9936,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.81,
+        "wordCount": 1743,
+        "characterCount": 10009,
+        "nonWhitespaceCharacterCount": 8211,
+        "newlineCount": 31
       }
     },
     "Material Reality/Measurements.md": {
@@ -3219,7 +3022,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 0.6933333333333334,
-      "characterCount": 1479,
+      "characterCount": 1442,
       "nonWhitespaceCharacterCount": 943,
       "newlineCount": 38,
       "readingTimeInMinutes": 0.7849056603773585,
@@ -3261,8 +3064,8 @@
         "grossweight"
       ],
       "createdDate": 1795596381892,
-      "modifiedDate": 1795596381892,
-      "sizeInBytes": 1865,
+      "modifiedDate": 1798033086292,
+      "sizeInBytes": 1793,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 0.6933333333333334,
@@ -3309,31 +3112,40 @@
         ]
       }
     },
-    "Material Reality/Currencies.md": {
+    "Material Reality/Engineering/The Limbs of the Constructs.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 1209,
+      "wordCount": 2492,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 4.03,
-      "characterCount": 7751,
-      "nonWhitespaceCharacterCount": 6420,
-      "newlineCount": 54,
-      "readingTimeInMinutes": 4.562264150943396,
-      "linkCount": 0,
+      "pageCount": 8.306666666666667,
+      "characterCount": 13897,
+      "nonWhitespaceCharacterCount": 11359,
+      "newlineCount": 75,
+      "readingTimeInMinutes": 9.403773584905661,
+      "linkCount": 1,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381876,
-      "modifiedDate": 1795596381876,
-      "sizeInBytes": 7846,
+      "aliases": [
+        "Construct Drives",
+        "The Limbs of the Constructs"
+      ],
+      "createdDate": 1797957802218,
+      "modifiedDate": 1798021010344,
+      "sizeInBytes": 13966,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 4.03,
-        "wordCount": 1209,
-        "characterCount": 7751,
-        "nonWhitespaceCharacterCount": 6420,
-        "newlineCount": 54
+        "pageCount": 8.306666666666667,
+        "wordCount": 2492,
+        "characterCount": 13971,
+        "nonWhitespaceCharacterCount": 11359,
+        "newlineCount": 75
+      },
+      "frontmatter": {
+        "aliases": [
+          "Construct Drives",
+          "The Limbs of the Constructs"
+        ]
       }
     },
     "Material Reality/Engineering/The Breath of the City.md": {
@@ -3363,33 +3175,6 @@
         "newlineCount": 13
       }
     },
-    "Material Reality/Engineering/Gunpowder and Steam.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 157,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.5233333333333333,
-      "characterCount": 932,
-      "nonWhitespaceCharacterCount": 770,
-      "newlineCount": 4,
-      "readingTimeInMinutes": 0.5924528301886792,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381892,
-      "modifiedDate": 1795596381892,
-      "sizeInBytes": 932,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.5233333333333333,
-        "wordCount": 157,
-        "characterCount": 932,
-        "nonWhitespaceCharacterCount": 770,
-        "newlineCount": 4
-      }
-    },
     "Material Reality/Engineering/Ranged Arms.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3415,6 +3200,33 @@
         "characterCount": 10778,
         "nonWhitespaceCharacterCount": 8992,
         "newlineCount": 25
+      }
+    },
+    "Material Reality/Engineering/Gunpowder and Steam.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 157,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.5233333333333333,
+      "characterCount": 932,
+      "nonWhitespaceCharacterCount": 770,
+      "newlineCount": 4,
+      "readingTimeInMinutes": 0.5924528301886792,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381892,
+      "modifiedDate": 1795596381892,
+      "sizeInBytes": 932,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.5233333333333333,
+        "wordCount": 157,
+        "characterCount": 932,
+        "nonWhitespaceCharacterCount": 770,
+        "newlineCount": 4
       }
     },
     "Material Reality/Engineering/Circulean Warfare Across the Ages.md": {
@@ -3444,33 +3256,6 @@
         "newlineCount": 47
       }
     },
-    "Material Reality/Engineering/Arlosian Metallurgy.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2910,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 9.7,
-      "characterCount": 17697,
-      "nonWhitespaceCharacterCount": 14662,
-      "newlineCount": 65,
-      "readingTimeInMinutes": 10.981132075471699,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381892,
-      "modifiedDate": 1795729391319,
-      "sizeInBytes": 17697,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 9.7,
-        "wordCount": 2910,
-        "characterCount": 17697,
-        "nonWhitespaceCharacterCount": 14662,
-        "newlineCount": 65
-      }
-    },
     "Material Reality/Engineering/Arlosian Naval Technology.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3498,33 +3283,6 @@
         "newlineCount": 244
       }
     },
-    "Material Reality/Engineering/Arlosian Material Science.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 10501,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 35.00333333333333,
-      "characterCount": 61881,
-      "nonWhitespaceCharacterCount": 50867,
-      "newlineCount": 314,
-      "readingTimeInMinutes": 39.62641509433962,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381892,
-      "modifiedDate": 1797872224388,
-      "sizeInBytes": 61881,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 35.00333333333333,
-        "wordCount": 10501,
-        "characterCount": 61881,
-        "nonWhitespaceCharacterCount": 50867,
-        "newlineCount": 314
-      }
-    },
     "Material Reality/Engineering/Arlosian Fulminance.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3548,10 +3306,10 @@
       "sizeInBytes": 25170,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 14.576666666666666,
-        "wordCount": 4373,
-        "characterCount": 25677,
-        "nonWhitespaceCharacterCount": 21144,
+        "pageCount": 14.28,
+        "wordCount": 4284,
+        "characterCount": 25116,
+        "nonWhitespaceCharacterCount": 20754,
         "newlineCount": 85
       },
       "frontmatter": {
@@ -3559,6 +3317,87 @@
           "Fulminance",
           "The Fulminant Turn"
         ]
+      }
+    },
+    "Material Reality/Engineering/Arlosian Metallurgy.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2910,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.7,
+      "characterCount": 17697,
+      "nonWhitespaceCharacterCount": 14662,
+      "newlineCount": 65,
+      "readingTimeInMinutes": 10.981132075471699,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381892,
+      "modifiedDate": 1795729391319,
+      "sizeInBytes": 17697,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.7,
+        "wordCount": 2910,
+        "characterCount": 17697,
+        "nonWhitespaceCharacterCount": 14662,
+        "newlineCount": 65
+      }
+    },
+    "Material Reality/Engineering/Arlosian Material Science.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 10501,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 35.00333333333333,
+      "characterCount": 61568,
+      "nonWhitespaceCharacterCount": 50867,
+      "newlineCount": 314,
+      "readingTimeInMinutes": 39.62641509433962,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381892,
+      "modifiedDate": 1798024595666,
+      "sizeInBytes": 61568,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 35.00333333333333,
+        "wordCount": 10501,
+        "characterCount": 61881,
+        "nonWhitespaceCharacterCount": 50867,
+        "newlineCount": 314
+      }
+    },
+    "Material Reality/Engineering/Arlosian Aeronautics.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2418,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 8.06,
+      "characterCount": 15510,
+      "nonWhitespaceCharacterCount": 13041,
+      "newlineCount": 77,
+      "readingTimeInMinutes": 9.124528301886793,
+      "linkCount": 15,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381892,
+      "modifiedDate": 1797942584377,
+      "sizeInBytes": 15510,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 8.06,
+        "wordCount": 2418,
+        "characterCount": 15510,
+        "nonWhitespaceCharacterCount": 13041,
+        "newlineCount": 77
       }
     },
     "Material Reality/Engineering/Arlosian Engines.md": {
@@ -3583,7 +3422,7 @@
         "noteCount": 1,
         "pageCount": 11.9,
         "wordCount": 3570,
-        "characterCount": 20383,
+        "characterCount": 20296,
         "nonWhitespaceCharacterCount": 16657,
         "newlineCount": 88
       }
@@ -3628,33 +3467,6 @@
         ]
       }
     },
-    "Material Reality/Engineering/Arlosian Aeronautics.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2418,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 8.06,
-      "characterCount": 15510,
-      "nonWhitespaceCharacterCount": 13041,
-      "newlineCount": 77,
-      "readingTimeInMinutes": 9.124528301886793,
-      "linkCount": 15,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381892,
-      "modifiedDate": 1797942584377,
-      "sizeInBytes": 15510,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 8.14,
-        "wordCount": 2442,
-        "characterCount": 15741,
-        "nonWhitespaceCharacterCount": 13169,
-        "newlineCount": 79
-      }
-    },
     "Material Reality/Engineering/Air-Arms.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3690,7 +3502,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 10.436666666666667,
-      "characterCount": 18258,
+      "characterCount": 18213,
       "nonWhitespaceCharacterCount": 15027,
       "newlineCount": 46,
       "readingTimeInMinutes": 11.815094339622641,
@@ -3703,13 +3515,13 @@
         "brassbacks"
       ],
       "createdDate": 1795596381892,
-      "modifiedDate": 1797872224386,
-      "sizeInBytes": 18340,
+      "modifiedDate": 1797958537254,
+      "sizeInBytes": 18289,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 10.436666666666667,
         "wordCount": 3131,
-        "characterCount": 18258,
+        "characterCount": 18213,
         "nonWhitespaceCharacterCount": 15027,
         "newlineCount": 46
       },
@@ -3722,6 +3534,33 @@
         ]
       }
     },
+    "Material Reality/Currencies.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1209,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.03,
+      "characterCount": 7696,
+      "nonWhitespaceCharacterCount": 6418,
+      "newlineCount": 54,
+      "readingTimeInMinutes": 4.562264150943396,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381876,
+      "modifiedDate": 1798032960692,
+      "sizeInBytes": 7791,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.03,
+        "wordCount": 1209,
+        "characterCount": 7751,
+        "nonWhitespaceCharacterCount": 6420,
+        "newlineCount": 54
+      }
+    },
     "Material Reality/Arlosian Mathematics.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3730,7 +3569,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 0.48,
-      "characterCount": 919,
+      "characterCount": 915,
       "nonWhitespaceCharacterCount": 767,
       "newlineCount": 5,
       "readingTimeInMinutes": 0.5433962264150943,
@@ -3738,8 +3577,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596381876,
-      "modifiedDate": 1795606520620,
-      "sizeInBytes": 927,
+      "modifiedDate": 1798032634205,
+      "sizeInBytes": 923,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 0.48,
@@ -3747,6 +3586,42 @@
         "characterCount": 919,
         "nonWhitespaceCharacterCount": 767,
         "newlineCount": 5
+      }
+    },
+    "Material Reality/Arlosian Dozenal.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1767,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.89,
+      "characterCount": 12444,
+      "nonWhitespaceCharacterCount": 10452,
+      "newlineCount": 100,
+      "readingTimeInMinutes": 6.667924528301887,
+      "linkCount": 13,
+      "embedCount": 0,
+      "aliases": [
+        "dozenal",
+        "duodecimal"
+      ],
+      "createdDate": 1795596381876,
+      "modifiedDate": 1798032379082,
+      "sizeInBytes": 12697,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.916666666666667,
+        "wordCount": 1775,
+        "characterCount": 12591,
+        "nonWhitespaceCharacterCount": 10492,
+        "newlineCount": 100
+      },
+      "frontmatter": {
+        "aliases": [
+          "dozenal",
+          "duodecimal"
+        ]
       }
     },
     "maps/Arlos_Circle_Sea_handdrawn.png": {
@@ -3776,66 +3651,137 @@
         "newlineCount": 0
       }
     },
-    "CLAUDE.md": {
+    "Lurist_Dress_The_Torso_and_Arms.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 901,
+      "wordCount": 4351,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 3.0033333333333334,
-      "characterCount": 6359,
-      "nonWhitespaceCharacterCount": 5162,
-      "newlineCount": 82,
-      "readingTimeInMinutes": 3.4,
+      "pageCount": 14.503333333333334,
+      "characterCount": 24745,
+      "nonWhitespaceCharacterCount": 20128,
+      "newlineCount": 161,
+      "readingTimeInMinutes": 16.418867924528303,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381849,
-      "modifiedDate": 1795597410696,
-      "sizeInBytes": 6359,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 3.0033333333333334,
-        "wordCount": 901,
-        "characterCount": 6359,
-        "nonWhitespaceCharacterCount": 5162,
-        "newlineCount": 82
-      }
-    },
-    "Languages/Ngerhemäir.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 212,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.7066666666666667,
-      "characterCount": 1361,
-      "nonWhitespaceCharacterCount": 1103,
-      "newlineCount": 37,
-      "readingTimeInMinutes": 0.8,
-      "linkCount": 1,
-      "embedCount": 0,
       "aliases": [
-        "Engelemair",
-        "Alvai tongue"
+        "vestments",
+        "sleeve-binding",
+        "tender's cloth",
+        "creed band",
+        "wrist-thread",
+        "chain of office",
+        "wool rule",
+        "pyrewright"
       ],
-      "createdDate": 1795596381876,
-      "modifiedDate": 1795596381876,
-      "sizeInBytes": 1434,
+      "createdDate": 1795677784968,
+      "modifiedDate": 1795677784968,
+      "sizeInBytes": 24904,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.7066666666666667,
-        "wordCount": 212,
-        "characterCount": 1361,
-        "nonWhitespaceCharacterCount": 1103,
-        "newlineCount": 37
+        "pageCount": 14.503333333333334,
+        "wordCount": 4351,
+        "characterCount": 24745,
+        "nonWhitespaceCharacterCount": 20128,
+        "newlineCount": 161
       },
       "frontmatter": {
         "aliases": [
-          "Engelemair",
-          "Alvai tongue"
+          "vestments",
+          "sleeve-binding",
+          "tender's cloth",
+          "creed band",
+          "wrist-thread",
+          "chain of office",
+          "wool rule",
+          "pyrewright"
+        ]
+      }
+    },
+    "Lurist_Dress_The_Head.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 4975,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 16.583333333333332,
+      "characterCount": 28430,
+      "nonWhitespaceCharacterCount": 23154,
+      "newlineCount": 181,
+      "readingTimeInMinutes": 18.77358490566038,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [
+        "head covering",
+        "clean brow",
+        "six-gored cap",
+        "contract headcloth",
+        "sailor's ring",
+        "masking nights"
+      ],
+      "createdDate": 1795677784958,
+      "modifiedDate": 1795677784960,
+      "sizeInBytes": 28565,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 16.583333333333332,
+        "wordCount": 4975,
+        "characterCount": 28430,
+        "nonWhitespaceCharacterCount": 23154,
+        "newlineCount": 181
+      },
+      "frontmatter": {
+        "aliases": [
+          "head covering",
+          "clean brow",
+          "six-gored cap",
+          "contract headcloth",
+          "sailor's ring",
+          "masking nights"
+        ]
+      }
+    },
+    "Lurist_Dress_The_Abdomen_Legs_and_Feet.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1710,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.7,
+      "characterCount": 10014,
+      "nonWhitespaceCharacterCount": 8181,
+      "newlineCount": 73,
+      "readingTimeInMinutes": 6.452830188679245,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [
+        "girdle",
+        "loincloth",
+        "belly-band",
+        "hose",
+        "rope sandal"
+      ],
+      "createdDate": 1795677784950,
+      "modifiedDate": 1795677784950,
+      "sizeInBytes": 10102,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.7,
+        "wordCount": 1710,
+        "characterCount": 10014,
+        "nonWhitespaceCharacterCount": 8181,
+        "newlineCount": 73
+      },
+      "frontmatter": {
+        "aliases": [
+          "girdle",
+          "loincloth",
+          "belly-band",
+          "hose",
+          "rope sandal"
         ]
       }
     },
@@ -3891,33 +3837,6 @@
         "characterCount": 39,
         "nonWhitespaceCharacterCount": 34,
         "newlineCount": 1
-      }
-    },
-    "Languages/Naming Patterns.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 246,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.82,
-      "characterCount": 2051,
-      "nonWhitespaceCharacterCount": 1728,
-      "newlineCount": 47,
-      "readingTimeInMinutes": 0.9283018867924528,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381876,
-      "modifiedDate": 1795596381876,
-      "sizeInBytes": 2060,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.82,
-        "wordCount": 246,
-        "characterCount": 2051,
-        "nonWhitespaceCharacterCount": 1728,
-        "newlineCount": 47
       }
     },
     "Languages/Suurese/Virellic.md": {
@@ -4001,6 +3920,69 @@
         "newlineCount": 0
       }
     },
+    "Languages/Ngerhemäir.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 212,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.7066666666666667,
+      "characterCount": 1361,
+      "nonWhitespaceCharacterCount": 1103,
+      "newlineCount": 37,
+      "readingTimeInMinutes": 0.8,
+      "linkCount": 1,
+      "embedCount": 0,
+      "aliases": [
+        "Engelemair",
+        "Alvai tongue"
+      ],
+      "createdDate": 1795596381876,
+      "modifiedDate": 1795596381876,
+      "sizeInBytes": 1434,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.7066666666666667,
+        "wordCount": 212,
+        "characterCount": 1361,
+        "nonWhitespaceCharacterCount": 1103,
+        "newlineCount": 37
+      },
+      "frontmatter": {
+        "aliases": [
+          "Engelemair",
+          "Alvai tongue"
+        ]
+      }
+    },
+    "Languages/Naming Patterns.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 246,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.82,
+      "characterCount": 2051,
+      "nonWhitespaceCharacterCount": 1728,
+      "newlineCount": 47,
+      "readingTimeInMinutes": 0.9283018867924528,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381876,
+      "modifiedDate": 1795596381876,
+      "sizeInBytes": 2060,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.82,
+        "wordCount": 246,
+        "characterCount": 2051,
+        "nonWhitespaceCharacterCount": 1728,
+        "newlineCount": 47
+      }
+    },
     "Geography/Water Features/Open Ocean.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -4066,33 +4048,6 @@
         ]
       }
     },
-    "Geography/Settlements/Paltos.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 514,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.7133333333333334,
-      "characterCount": 3221,
-      "nonWhitespaceCharacterCount": 2702,
-      "newlineCount": 5,
-      "readingTimeInMinutes": 1.939622641509434,
-      "linkCount": 6,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381876,
-      "modifiedDate": 1795596381876,
-      "sizeInBytes": 3221,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.7133333333333334,
-        "wordCount": 514,
-        "characterCount": 3221,
-        "nonWhitespaceCharacterCount": 2702,
-        "newlineCount": 5
-      }
-    },
     "Geography/Settlements/Virell.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -4101,7 +4056,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 22.143333333333334,
-      "characterCount": 41326,
+      "characterCount": 41093,
       "nonWhitespaceCharacterCount": 34228,
       "newlineCount": 234,
       "readingTimeInMinutes": 25.067924528301887,
@@ -4109,8 +4064,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596381876,
-      "modifiedDate": 1795729391271,
-      "sizeInBytes": 41465,
+      "modifiedDate": 1798032156296,
+      "sizeInBytes": 41226,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 22.143333333333334,
@@ -4136,7 +4091,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 7.316666666666666,
-      "characterCount": 14009,
+      "characterCount": 13924,
       "nonWhitespaceCharacterCount": 11652,
       "newlineCount": 86,
       "readingTimeInMinutes": 8.283018867924529,
@@ -4146,8 +4101,8 @@
         "Remea"
       ],
       "createdDate": 1795596381876,
-      "modifiedDate": 1795606520618,
-      "sizeInBytes": 14123,
+      "modifiedDate": 1798031462483,
+      "sizeInBytes": 14028,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 7.316666666666666,
@@ -4168,6 +4123,66 @@
         "aliases": [
           "Remea"
         ]
+      }
+    },
+    "Geography/Settlements/Port Singa.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2439,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 8.13,
+      "characterCount": 14492,
+      "nonWhitespaceCharacterCount": 12028,
+      "newlineCount": 44,
+      "readingTimeInMinutes": 9.20377358490566,
+      "linkCount": 16,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381876,
+      "modifiedDate": 1798031028161,
+      "sizeInBytes": 14532,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 8.13,
+        "wordCount": 2439,
+        "characterCount": 14535,
+        "nonWhitespaceCharacterCount": 12028,
+        "newlineCount": 44
+      },
+      "frontmatter": {
+        "tags": [
+          "city",
+          "geopolitical"
+        ]
+      }
+    },
+    "Geography/Settlements/Paltos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 514,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.7133333333333334,
+      "characterCount": 3217,
+      "nonWhitespaceCharacterCount": 2702,
+      "newlineCount": 5,
+      "readingTimeInMinutes": 1.939622641509434,
+      "linkCount": 6,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381876,
+      "modifiedDate": 1798031023214,
+      "sizeInBytes": 3217,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.7133333333333334,
+        "wordCount": 514,
+        "characterCount": 3221,
+        "nonWhitespaceCharacterCount": 2702,
+        "newlineCount": 5
       }
     },
     "Geography/Settlements/Edomis.md": {
@@ -4205,7 +4220,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 7.126666666666667,
-      "characterCount": 12773,
+      "characterCount": 12739,
       "nonWhitespaceCharacterCount": 10570,
       "newlineCount": 35,
       "readingTimeInMinutes": 8.067924528301887,
@@ -4213,8 +4228,8 @@
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596381876,
-      "modifiedDate": 1795596381876,
-      "sizeInBytes": 12773,
+      "modifiedDate": 1798034717080,
+      "sizeInBytes": 12739,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 7.126666666666667,
@@ -4224,74 +4239,47 @@
         "newlineCount": 35
       }
     },
-    "Geography/Settlements/Port Singa.md": {
+    "Geography/Settlements/City of Balboa.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 2439,
+      "wordCount": 2318,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 8.13,
-      "characterCount": 14535,
-      "nonWhitespaceCharacterCount": 12028,
-      "newlineCount": 44,
-      "readingTimeInMinutes": 9.20377358490566,
-      "linkCount": 16,
-      "embedCount": 0,
-      "aliases": null,
+      "pageCount": 7.726666666666667,
+      "characterCount": 14835,
+      "nonWhitespaceCharacterCount": 12436,
+      "newlineCount": 74,
+      "readingTimeInMinutes": 8.747169811320754,
+      "linkCount": 0,
+      "embedCount": 1,
+      "aliases": [
+        "Balboa City",
+        "Balboa proper"
+      ],
       "createdDate": 1795596381876,
-      "modifiedDate": 1795596381876,
-      "sizeInBytes": 14579,
+      "modifiedDate": 1798030882794,
+      "sizeInBytes": 15098,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 8.13,
-        "wordCount": 2439,
-        "characterCount": 14535,
-        "nonWhitespaceCharacterCount": 12028,
-        "newlineCount": 44
+        "pageCount": 7.773333333333333,
+        "wordCount": 2332,
+        "characterCount": 14991,
+        "nonWhitespaceCharacterCount": 12503,
+        "newlineCount": 74
       },
       "frontmatter": {
         "tags": [
-          "city",
-          "geopolitical"
-        ]
-      }
-    },
-    "Geography/Settlements/An-Mirda.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1028,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 3.4266666666666667,
-      "characterCount": 6518,
-      "nonWhitespaceCharacterCount": 5418,
-      "newlineCount": 38,
-      "readingTimeInMinutes": 3.879245283018868,
-      "linkCount": 6,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795606520616,
-      "sizeInBytes": 6637,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 3.4266666666666667,
-        "wordCount": 1028,
-        "characterCount": 6518,
-        "nonWhitespaceCharacterCount": 5418,
-        "newlineCount": 38
-      },
-      "frontmatter": {
-        "tags": [
-          "an-suur",
-          "antiquity",
-          "city",
           "geopolitical",
-          "historic",
-          "lurism",
-          "timeline"
+          "lavion",
+          "balboa",
+          "rimec-suur",
+          "city",
+          "ertra"
+        ],
+        "aliases": [
+          "Balboa City",
+          "Balboa proper"
         ]
       }
     },
@@ -4322,47 +4310,41 @@
         "newlineCount": 53
       }
     },
-    "Geography/Settlements/City of Balboa.md": {
+    "Geography/Settlements/An-Mirda.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 2332,
+      "wordCount": 1028,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 7.773333333333333,
-      "characterCount": 14991,
-      "nonWhitespaceCharacterCount": 12503,
-      "newlineCount": 74,
-      "readingTimeInMinutes": 8.8,
-      "linkCount": 0,
-      "embedCount": 1,
-      "aliases": [
-        "Balboa City",
-        "Balboa proper"
-      ],
-      "createdDate": 1795596381876,
-      "modifiedDate": 1795729391267,
-      "sizeInBytes": 15265,
+      "pageCount": 3.4266666666666667,
+      "characterCount": 6481,
+      "nonWhitespaceCharacterCount": 5418,
+      "newlineCount": 38,
+      "readingTimeInMinutes": 3.879245283018868,
+      "linkCount": 6,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381861,
+      "modifiedDate": 1798030274534,
+      "sizeInBytes": 6591,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 7.773333333333333,
-        "wordCount": 2332,
-        "characterCount": 14991,
-        "nonWhitespaceCharacterCount": 12503,
-        "newlineCount": 74
+        "pageCount": 3.4266666666666667,
+        "wordCount": 1028,
+        "characterCount": 6518,
+        "nonWhitespaceCharacterCount": 5418,
+        "newlineCount": 38
       },
       "frontmatter": {
         "tags": [
-          "geopolitical",
-          "lavion",
-          "balboa",
-          "rimec-suur",
+          "an-suur",
+          "antiquity",
           "city",
-          "ertra"
-        ],
-        "aliases": [
-          "Balboa City",
-          "Balboa proper"
+          "geopolitical",
+          "historic",
+          "lurism",
+          "timeline"
         ]
       }
     },
@@ -4420,79 +4402,6 @@
         "newlineCount": 1
       }
     },
-    "Geography/Regions/Beyond the Circle Sea.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 3,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.01,
-      "characterCount": 20,
-      "nonWhitespaceCharacterCount": 15,
-      "newlineCount": 2,
-      "readingTimeInMinutes": 0.011320754716981131,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795596381861,
-      "sizeInBytes": 20,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.01,
-        "wordCount": 3,
-        "characterCount": 20,
-        "nonWhitespaceCharacterCount": 15,
-        "newlineCount": 2
-      }
-    },
-    "Geography/Regions/Circulean/The Varsenne Basin.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 5895,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 19.65,
-      "characterCount": 36641,
-      "nonWhitespaceCharacterCount": 30497,
-      "newlineCount": 123,
-      "readingTimeInMinutes": 22.245283018867923,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [
-        "The Varsenne Basin",
-        "Varsenne",
-        "the Varsa basin",
-        "Lavion",
-        "Kingdom of Lavion",
-        "Lavienese",
-        "House de Lavion"
-      ],
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795606520615,
-      "sizeInBytes": 36802,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 19.65,
-        "wordCount": 5895,
-        "characterCount": 36641,
-        "nonWhitespaceCharacterCount": 30497,
-        "newlineCount": 123
-      },
-      "frontmatter": {
-        "aliases": [
-          "The Varsenne Basin",
-          "Varsenne",
-          "the Varsa basin",
-          "Lavion",
-          "Kingdom of Lavion",
-          "Lavienese",
-          "House de Lavion"
-        ]
-      }
-    },
     "Geography/Regions/Circulean/Wolves' Teeth Mountains.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -4533,37 +4442,87 @@
         ]
       }
     },
-    "Geography/Regions/Circulean/Riv-î-Tep.md": {
+    "Geography/Regions/Circulean/The Varsenne Basin.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 1983,
+      "wordCount": 5885,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 6.61,
-      "characterCount": 12453,
-      "nonWhitespaceCharacterCount": 10359,
-      "newlineCount": 64,
-      "readingTimeInMinutes": 7.483018867924528,
-      "linkCount": 8,
+      "pageCount": 19.616666666666667,
+      "characterCount": 36457,
+      "nonWhitespaceCharacterCount": 30446,
+      "newlineCount": 122,
+      "readingTimeInMinutes": 22.20754716981132,
+      "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
+      "aliases": [
+        "The Varsenne Basin",
+        "Varsenne",
+        "the Varsa basin",
+        "Lavion",
+        "Kingdom of Lavion",
+        "Lavienese",
+        "House de Lavion"
+      ],
       "createdDate": 1795596381861,
-      "modifiedDate": 1795596381861,
-      "sizeInBytes": 12532,
+      "modifiedDate": 1798034842669,
+      "sizeInBytes": 36609,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 6.61,
-        "wordCount": 1983,
-        "characterCount": 12453,
-        "nonWhitespaceCharacterCount": 10359,
-        "newlineCount": 64
+        "pageCount": 19.65,
+        "wordCount": 5895,
+        "characterCount": 36641,
+        "nonWhitespaceCharacterCount": 30497,
+        "newlineCount": 123
       },
       "frontmatter": {
-        "aliases": null,
-        "tags": [
-          "geological",
-          "an-suur"
+        "aliases": [
+          "The Varsenne Basin",
+          "Varsenne",
+          "the Varsa basin",
+          "Lavion",
+          "Kingdom of Lavion",
+          "Lavienese",
+          "House de Lavion"
+        ]
+      }
+    },
+    "Geography/Regions/Circulean/Svenu.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 5442,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 18.14,
+      "characterCount": 32701,
+      "nonWhitespaceCharacterCount": 27007,
+      "newlineCount": 109,
+      "readingTimeInMinutes": 20.535849056603773,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [
+        "Svenu",
+        "the Svenish",
+        "the matriarchy of the ice-sea"
+      ],
+      "createdDate": 1795596381861,
+      "modifiedDate": 1795606520614,
+      "sizeInBytes": 32835,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 18.14,
+        "wordCount": 5442,
+        "characterCount": 32701,
+        "nonWhitespaceCharacterCount": 27007,
+        "newlineCount": 109
+      },
+      "frontmatter": {
+        "aliases": [
+          "Svenu",
+          "the Svenish",
+          "the matriarchy of the ice-sea"
         ]
       }
     },
@@ -4628,41 +4587,37 @@
         "newlineCount": 25
       }
     },
-    "Geography/Regions/Circulean/Svenu.md": {
+    "Geography/Regions/Circulean/Riv-î-Tep.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 5442,
+      "wordCount": 1983,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 18.14,
-      "characterCount": 32701,
-      "nonWhitespaceCharacterCount": 27007,
-      "newlineCount": 109,
-      "readingTimeInMinutes": 20.535849056603773,
-      "linkCount": 0,
+      "pageCount": 6.61,
+      "characterCount": 12453,
+      "nonWhitespaceCharacterCount": 10359,
+      "newlineCount": 64,
+      "readingTimeInMinutes": 7.483018867924528,
+      "linkCount": 8,
       "embedCount": 0,
-      "aliases": [
-        "Svenu",
-        "the Svenish",
-        "the matriarchy of the ice-sea"
-      ],
+      "aliases": null,
       "createdDate": 1795596381861,
-      "modifiedDate": 1795606520614,
-      "sizeInBytes": 32835,
+      "modifiedDate": 1795596381861,
+      "sizeInBytes": 12532,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 18.14,
-        "wordCount": 5442,
-        "characterCount": 32701,
-        "nonWhitespaceCharacterCount": 27007,
-        "newlineCount": 109
+        "pageCount": 6.61,
+        "wordCount": 1983,
+        "characterCount": 12453,
+        "nonWhitespaceCharacterCount": 10359,
+        "newlineCount": 64
       },
       "frontmatter": {
-        "aliases": [
-          "Svenu",
-          "the Svenish",
-          "the matriarchy of the ice-sea"
+        "aliases": null,
+        "tags": [
+          "geological",
+          "an-suur"
         ]
       }
     },
@@ -4697,46 +4652,6 @@
       "frontmatter": {
         "aliases": [
           "southern continent"
-        ]
-      }
-    },
-    "Geography/Regions/Circulean/Ertra.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1655,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 5.516666666666667,
-      "characterCount": 10310,
-      "nonWhitespaceCharacterCount": 8560,
-      "newlineCount": 48,
-      "readingTimeInMinutes": 6.245283018867925,
-      "linkCount": 14,
-      "embedCount": 0,
-      "aliases": [
-        "Peninsula",
-        "Ertrese Peninsula"
-      ],
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795596381861,
-      "sizeInBytes": 10406,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 5.516666666666667,
-        "wordCount": 1655,
-        "characterCount": 10310,
-        "nonWhitespaceCharacterCount": 8560,
-        "newlineCount": 48
-      },
-      "frontmatter": {
-        "tags": [
-          "geological",
-          "rimec-suur"
-        ],
-        "aliases": [
-          "Peninsula",
-          "Ertrese Peninsula"
         ]
       }
     },
@@ -4790,47 +4705,6 @@
         ]
       }
     },
-    "Geography/Regions/Circulean/An-Suur.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 4725,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 15.75,
-      "characterCount": 28396,
-      "nonWhitespaceCharacterCount": 23524,
-      "newlineCount": 84,
-      "readingTimeInMinutes": 17.830188679245282,
-      "linkCount": 3,
-      "embedCount": 0,
-      "aliases": [
-        "An-Suur",
-        "the Anish homeland"
-      ],
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795607769863,
-      "sizeInBytes": 28499,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 15.75,
-        "wordCount": 4725,
-        "characterCount": 28396,
-        "nonWhitespaceCharacterCount": 23524,
-        "newlineCount": 84
-      },
-      "frontmatter": {
-        "tags": [
-          "geological",
-          "an-suur",
-          "lurism"
-        ],
-        "aliases": [
-          "An-Suur",
-          "the Anish homeland"
-        ]
-      }
-    },
     "Geography/Regions/Circulean/Lu-Pto.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -4856,33 +4730,6 @@
         "characterCount": 7917,
         "nonWhitespaceCharacterCount": 6575,
         "newlineCount": 43
-      }
-    },
-    "Geography/Regions/Circulean/Kiriya.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 11,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.03666666666666667,
-      "characterCount": 71,
-      "nonWhitespaceCharacterCount": 60,
-      "newlineCount": 2,
-      "readingTimeInMinutes": 0.04150943396226415,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795596381861,
-      "sizeInBytes": 72,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.03666666666666667,
-        "wordCount": 11,
-        "characterCount": 71,
-        "nonWhitespaceCharacterCount": 60,
-        "newlineCount": 2
       }
     },
     "Geography/Regions/Circulean/Lu-An.md": {
@@ -4921,6 +4768,141 @@
         "aliases": [
           "Lonely Plains"
         ]
+      }
+    },
+    "Geography/Regions/Circulean/Kiriya.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 11,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.03666666666666667,
+      "characterCount": 71,
+      "nonWhitespaceCharacterCount": 60,
+      "newlineCount": 2,
+      "readingTimeInMinutes": 0.04150943396226415,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381861,
+      "modifiedDate": 1795596381861,
+      "sizeInBytes": 72,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.03666666666666667,
+        "wordCount": 11,
+        "characterCount": 71,
+        "nonWhitespaceCharacterCount": 60,
+        "newlineCount": 2
+      }
+    },
+    "Geography/Regions/Circulean/Ertra.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1655,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.516666666666667,
+      "characterCount": 10263,
+      "nonWhitespaceCharacterCount": 8560,
+      "newlineCount": 48,
+      "readingTimeInMinutes": 6.245283018867925,
+      "linkCount": 14,
+      "embedCount": 0,
+      "aliases": [
+        "Peninsula",
+        "Ertrese Peninsula"
+      ],
+      "createdDate": 1795596381861,
+      "modifiedDate": 1798034724031,
+      "sizeInBytes": 10352,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.516666666666667,
+        "wordCount": 1655,
+        "characterCount": 10310,
+        "nonWhitespaceCharacterCount": 8560,
+        "newlineCount": 48
+      },
+      "frontmatter": {
+        "tags": [
+          "geological",
+          "rimec-suur"
+        ],
+        "aliases": [
+          "Peninsula",
+          "Ertrese Peninsula"
+        ]
+      }
+    },
+    "Geography/Regions/Circulean/An-Suur.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 4725,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 15.75,
+      "characterCount": 28313,
+      "nonWhitespaceCharacterCount": 23524,
+      "newlineCount": 84,
+      "readingTimeInMinutes": 17.830188679245282,
+      "linkCount": 3,
+      "embedCount": 0,
+      "aliases": [
+        "An-Suur",
+        "the Anish homeland"
+      ],
+      "createdDate": 1795596381861,
+      "modifiedDate": 1798034719298,
+      "sizeInBytes": 28408,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 15.75,
+        "wordCount": 4725,
+        "characterCount": 28396,
+        "nonWhitespaceCharacterCount": 23524,
+        "newlineCount": 84
+      },
+      "frontmatter": {
+        "tags": [
+          "geological",
+          "an-suur",
+          "lurism"
+        ],
+        "aliases": [
+          "An-Suur",
+          "the Anish homeland"
+        ]
+      }
+    },
+    "Geography/Regions/Beyond the Circle Sea.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 3,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.01,
+      "characterCount": 20,
+      "nonWhitespaceCharacterCount": 15,
+      "newlineCount": 2,
+      "readingTimeInMinutes": 0.011320754716981131,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381861,
+      "modifiedDate": 1795596381861,
+      "sizeInBytes": 20,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.01,
+        "wordCount": 3,
+        "characterCount": 20,
+        "nonWhitespaceCharacterCount": 15,
+        "newlineCount": 2
       }
     },
     "Flora & Fauna/Gryphoids/Theronga.md": {
@@ -4964,33 +4946,6 @@
         ]
       }
     },
-    "Flora & Fauna/Gryphoids/Gryphoids by Habitat.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2906,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 9.686666666666667,
-      "characterCount": 18337,
-      "nonWhitespaceCharacterCount": 15234,
-      "newlineCount": 126,
-      "readingTimeInMinutes": 10.966037735849056,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795596381861,
-      "sizeInBytes": 18337,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 9.686666666666667,
-        "wordCount": 2906,
-        "characterCount": 18337,
-        "nonWhitespaceCharacterCount": 15234,
-        "newlineCount": 126
-      }
-    },
     "Flora & Fauna/Gryphoids/Royal Griffin.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -5016,6 +4971,60 @@
         "characterCount": 0,
         "nonWhitespaceCharacterCount": 0,
         "newlineCount": 0
+      }
+    },
+    "Flora & Fauna/Gryphoids/Gryphoids.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1323,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.41,
+      "characterCount": 10331,
+      "nonWhitespaceCharacterCount": 8738,
+      "newlineCount": 136,
+      "readingTimeInMinutes": 4.992452830188679,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381861,
+      "modifiedDate": 1795607769861,
+      "sizeInBytes": 10331,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.41,
+        "wordCount": 1323,
+        "characterCount": 10331,
+        "nonWhitespaceCharacterCount": 8738,
+        "newlineCount": 136
+      }
+    },
+    "Flora & Fauna/Gryphoids/Gryphoids by Habitat.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2906,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.686666666666667,
+      "characterCount": 18337,
+      "nonWhitespaceCharacterCount": 15234,
+      "newlineCount": 126,
+      "readingTimeInMinutes": 10.966037735849056,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381861,
+      "modifiedDate": 1795596381861,
+      "sizeInBytes": 18337,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.686666666666667,
+        "wordCount": 2906,
+        "characterCount": 18337,
+        "nonWhitespaceCharacterCount": 15234,
+        "newlineCount": 126
       }
     },
     "Flora & Fauna/Gryphoids/Gryphoid visualisation.md": {
@@ -5086,33 +5095,6 @@
           "maritime griffin",
           "Balboan griffin"
         ]
-      }
-    },
-    "Flora & Fauna/Gryphoids/Gryphoids.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1323,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.41,
-      "characterCount": 10331,
-      "nonWhitespaceCharacterCount": 8738,
-      "newlineCount": 136,
-      "readingTimeInMinutes": 4.992452830188679,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381861,
-      "modifiedDate": 1795607769861,
-      "sizeInBytes": 10331,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.41,
-        "wordCount": 1323,
-        "characterCount": 10331,
-        "nonWhitespaceCharacterCount": 8738,
-        "newlineCount": 136
       }
     },
     "data/timeline.yaml": {
@@ -5222,85 +5204,6 @@
         ]
       }
     },
-    "Cosmology/Elements/Elemental Hazards.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 841,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 2.8033333333333332,
-      "characterCount": 5145,
-      "nonWhitespaceCharacterCount": 4240,
-      "newlineCount": 37,
-      "readingTimeInMinutes": 3.1735849056603773,
-      "linkCount": 1,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381849,
-      "modifiedDate": 1795690089360,
-      "sizeInBytes": 5194,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 2.8033333333333332,
-        "wordCount": 841,
-        "characterCount": 5145,
-        "nonWhitespaceCharacterCount": 4240,
-        "newlineCount": 37
-      },
-      "frontmatter": {
-        "status": "early draft",
-        "canon": false
-      }
-    },
-    "Cosmology/Elements/Noble Element.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 6048,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 20.16,
-      "characterCount": 35798,
-      "nonWhitespaceCharacterCount": 29452,
-      "newlineCount": 155,
-      "readingTimeInMinutes": 22.82264150943396,
-      "linkCount": 14,
-      "embedCount": 6,
-      "aliases": [
-        "Noble Elements",
-        "Phlogistophor",
-        "Anapagonia",
-        "Maregina",
-        "Piatros",
-        "Morwynt",
-        "Noble Six",
-        "Kuapakalipa"
-      ],
-      "createdDate": 1795596381849,
-      "modifiedDate": 1795609442786,
-      "sizeInBytes": 35945,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 20.16,
-        "wordCount": 6048,
-        "characterCount": 35798,
-        "nonWhitespaceCharacterCount": 29452,
-        "newlineCount": 155
-      },
-      "frontmatter": {
-        "aliases": [
-          "Noble Elements",
-          "Phlogistophor",
-          "Anapagonia",
-          "Maregina",
-          "Piatros",
-          "Morwynt",
-          "Noble Six",
-          "Kuapakalipa"
-        ]
-      }
-    },
     "Cosmology/Elements/The Six Elements.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -5324,7 +5227,7 @@
         "Sixfold Circle"
       ],
       "createdDate": 1795596381849,
-      "modifiedDate": 1796113268602,
+      "modifiedDate": 1798041118133,
       "sizeInBytes": 13716,
       "sessionStart": {
         "noteCount": 1,
@@ -5386,45 +5289,97 @@
         "status": "early draft"
       }
     },
-    "Cosmology/Elements/Arlos Elemental Reality.md": {
+    "Cosmology/Elements/Noble Element.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 4431,
+      "wordCount": 6048,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 14.77,
-      "characterCount": 28641,
-      "nonWhitespaceCharacterCount": 24117,
-      "newlineCount": 83,
-      "readingTimeInMinutes": 16.720754716981133,
-      "linkCount": 0,
+      "pageCount": 20.16,
+      "characterCount": 35798,
+      "nonWhitespaceCharacterCount": 29452,
+      "newlineCount": 155,
+      "readingTimeInMinutes": 22.82264150943396,
+      "linkCount": 14,
+      "embedCount": 6,
+      "aliases": [
+        "Noble Elements",
+        "Phlogistophor",
+        "Anapagonia",
+        "Maregina",
+        "Piatros",
+        "Morwynt",
+        "Noble Six",
+        "Kuapakalipa"
+      ],
+      "createdDate": 1795596381849,
+      "modifiedDate": 1795609442786,
+      "sizeInBytes": 35945,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 20.16,
+        "wordCount": 6048,
+        "characterCount": 35798,
+        "nonWhitespaceCharacterCount": 29452,
+        "newlineCount": 155
+      },
+      "frontmatter": {
+        "aliases": [
+          "Noble Elements",
+          "Phlogistophor",
+          "Anapagonia",
+          "Maregina",
+          "Piatros",
+          "Morwynt",
+          "Noble Six",
+          "Kuapakalipa"
+        ]
+      }
+    },
+    "Cosmology/Elements/Elemental Hazards.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 841,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.8033333333333332,
+      "characterCount": 5145,
+      "nonWhitespaceCharacterCount": 4240,
+      "newlineCount": 37,
+      "readingTimeInMinutes": 3.1735849056603773,
+      "linkCount": 1,
       "embedCount": 0,
       "aliases": null,
       "createdDate": 1795596381849,
-      "modifiedDate": 1795680926927,
-      "sizeInBytes": 28641,
+      "modifiedDate": 1795690089360,
+      "sizeInBytes": 5194,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 14.77,
-        "wordCount": 4431,
-        "characterCount": 28641,
-        "nonWhitespaceCharacterCount": 24117,
-        "newlineCount": 83
+        "pageCount": 2.8033333333333332,
+        "wordCount": 841,
+        "characterCount": 5145,
+        "nonWhitespaceCharacterCount": 4240,
+        "newlineCount": 37
+      },
+      "frontmatter": {
+        "status": "early draft",
+        "canon": false
       }
     },
     "Cosmology/Aetheric Arts/Shaping.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 2166,
+      "wordCount": 2167,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 7.22,
-      "characterCount": 14411,
-      "nonWhitespaceCharacterCount": 12151,
+      "pageCount": 7.223333333333334,
+      "characterCount": 14369,
+      "nonWhitespaceCharacterCount": 12156,
       "newlineCount": 49,
-      "readingTimeInMinutes": 8.173584905660377,
+      "readingTimeInMinutes": 8.177358490566037,
       "linkCount": 4,
       "embedCount": 0,
       "aliases": [
@@ -5435,8 +5390,8 @@
         "Shaped"
       ],
       "createdDate": 1795596381849,
-      "modifiedDate": 1795607769857,
-      "sizeInBytes": 14497,
+      "modifiedDate": 1798031957943,
+      "sizeInBytes": 14448,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 7.22,
@@ -5455,60 +5410,6 @@
         ]
       }
     },
-    "Cosmology/Aetheric Arts/Aether.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 917,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 3.0566666666666666,
-      "characterCount": 5903,
-      "nonWhitespaceCharacterCount": 4911,
-      "newlineCount": 43,
-      "readingTimeInMinutes": 3.460377358490566,
-      "linkCount": 2,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381849,
-      "modifiedDate": 1795609442712,
-      "sizeInBytes": 5907,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 3.0566666666666666,
-        "wordCount": 917,
-        "characterCount": 5903,
-        "nonWhitespaceCharacterCount": 4911,
-        "newlineCount": 43
-      }
-    },
-    "Cosmology/Aetheric Arts/Hexcrafting.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1383,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.61,
-      "characterCount": 8531,
-      "nonWhitespaceCharacterCount": 7110,
-      "newlineCount": 21,
-      "readingTimeInMinutes": 5.218867924528302,
-      "linkCount": 7,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1795596381849,
-      "modifiedDate": 1795609442752,
-      "sizeInBytes": 8531,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.61,
-        "wordCount": 1383,
-        "characterCount": 8531,
-        "nonWhitespaceCharacterCount": 7110,
-        "newlineCount": 21
-      }
-    },
     "Cosmology/Aetheric Arts/Scalarism.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -5517,7 +5418,7 @@
       "wordCountTowardGoal": 0,
       "wordGoal": null,
       "pageCount": 2.3466666666666667,
-      "characterCount": 4714,
+      "characterCount": 4698,
       "nonWhitespaceCharacterCount": 3983,
       "newlineCount": 17,
       "readingTimeInMinutes": 2.6566037735849055,
@@ -5527,8 +5428,8 @@
         "Scalarist"
       ],
       "createdDate": 1795596381849,
-      "modifiedDate": 1795596381849,
-      "sizeInBytes": 4769,
+      "modifiedDate": 1798039568594,
+      "sizeInBytes": 4750,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 2.3466666666666667,
@@ -5570,6 +5471,33 @@
         "newlineCount": 38
       }
     },
+    "Cosmology/Aetheric Arts/Hexcrafting.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1383,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.61,
+      "characterCount": 8511,
+      "nonWhitespaceCharacterCount": 7110,
+      "newlineCount": 21,
+      "readingTimeInMinutes": 5.218867924528302,
+      "linkCount": 7,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381849,
+      "modifiedDate": 1798039564286,
+      "sizeInBytes": 8511,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.61,
+        "wordCount": 1383,
+        "characterCount": 8531,
+        "nonWhitespaceCharacterCount": 7110,
+        "newlineCount": 21
+      }
+    },
     "Cosmology/Aetheric Arts/Fractalism.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -5597,24 +5525,105 @@
         "newlineCount": 8
       }
     },
-    "Material Reality/Engineering/The Limbs of the Constructs.md": {
+    "Cosmology/Aetheric Arts/Aether.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 2500,
+      "wordCount": 917,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 8.333333333333334,
-      "characterCount": 14044,
-      "nonWhitespaceCharacterCount": 11413,
-      "newlineCount": 79,
-      "readingTimeInMinutes": 9.433962264150944,
+      "pageCount": 3.0566666666666666,
+      "characterCount": 5861,
+      "nonWhitespaceCharacterCount": 4911,
+      "newlineCount": 43,
+      "readingTimeInMinutes": 3.460377358490566,
+      "linkCount": 2,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381849,
+      "modifiedDate": 1798039562931,
+      "sizeInBytes": 5865,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 3.0566666666666666,
+        "wordCount": 917,
+        "characterCount": 5903,
+        "nonWhitespaceCharacterCount": 4911,
+        "newlineCount": 43
+      }
+    },
+    "CLAUDE.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 901,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 3.0033333333333334,
+      "characterCount": 6278,
+      "nonWhitespaceCharacterCount": 5162,
+      "newlineCount": 82,
+      "readingTimeInMinutes": 3.4,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1797957802218,
-      "modifiedDate": 1797957802218,
-      "sizeInBytes": 14044,
+      "createdDate": 1795596381849,
+      "modifiedDate": 1798039541507,
+      "sizeInBytes": 6278,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 3.0033333333333334,
+        "wordCount": 901,
+        "characterCount": 6359,
+        "nonWhitespaceCharacterCount": 5162,
+        "newlineCount": 82
+      }
+    },
+    "Geography/Settlements/Santra.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 185,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.6166666666666667,
+      "characterCount": 1166,
+      "nonWhitespaceCharacterCount": 977,
+      "newlineCount": 3,
+      "readingTimeInMinutes": 0.6981132075471698,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1798024175153,
+      "modifiedDate": 1798024456645,
+      "sizeInBytes": 1166,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Cosmology/Elements/The Elemental Reality of Arlos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 4395,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 14.65,
+      "characterCount": 28395,
+      "nonWhitespaceCharacterCount": 23909,
+      "newlineCount": 81,
+      "readingTimeInMinutes": 16.58490566037736,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1795596381849,
+      "modifiedDate": 1798040838314,
+      "sizeInBytes": 28395,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,

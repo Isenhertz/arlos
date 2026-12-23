@@ -15,7 +15,7 @@ Arlos is defined by the interplay of its six elements: Fire, Air, Water, Ice, St
 | 🌀 **Air**   | Motile         | Intangible, expansive, dispersive, connective |
 | 💧 **Water** | Adaptive       | Fluid, diluting, persistent, shaping          |
 | ❄ **Ice**    | Preservative   | Cold, still, inhibiting, retaining            |
-| 🪨 **Stone** | Enduring       | Solid, anchoring, structuring, reposing       |
+| 🗻 **Stone** | Enduring       | Solid, anchoring, structuring, reposing       |
 | 🌱 **Soil**  | Generative     | Living, nurturing, accumulating, activating   |
 
 ## The Elemental Relations
@@ -61,7 +61,7 @@ In contrast, the Antagonistic relations oscillate much more, and need but the sl
 - **Water <> Soil**: Density (Antagonistic)
 	Water will dilute, Soil will concentrate
 - **Fire <> Ice**: Temperature (Antagonistic)
-	Fire will melt, Ice will freeze
+	Fire will burn, Ice will freeze
 - **Air <> Stone**: Motility (Antagonistic)
 	Air will move, Stone will repose
 

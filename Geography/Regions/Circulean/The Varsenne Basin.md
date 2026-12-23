@@ -8,10 +8,9 @@ aliases:
   - Lavienese
   - House de Lavion
 ---
-
 ## Nomenclature
 
-The Varsenne is the name given to the whole basin of the Varsa: the river itself keeps the plainer form, while "Varsenne" is the broader, regional name applied to its entire watershed, covering every people and polity that has ever occupied it. This lorebook uses "the Varsenne Basin," or simply "the Varsenne," as the umbrella term for the region across all its periods, reserving "Lavion" and its adjective "Lavienese" specifically for the feudal kingdom founded by Genovrast "the Great" de Lavion in 998 AR, and for the dynasty, polity, and people bound to it. Lavion is the Varsenne's current and longest-lived political chapter, not a synonym for the basin itself -- a distinction earlier drafts of this lorebook blurred and this one does not.
+The Varsenne is the name given to the whole basin of the Varsa, the broader, regional name applied to its entire watershed, covering every people and polity that has ever occupied it. This lorebook uses "the Varsenne Basin," or simply "the Varsenne," as the umbrella term for the region across all its periods, reserving "Lavion" and its adjective "Lavienese" specifically for the feudal kingdom founded by Genovrast "the Great" de Lavion in 998 AR, and for the dynasty, polity, and people bound to it. Lavion is the Varsenne's current and longest-lived political chapter, not a synonym for the basin itself -- a distinction earlier drafts of this lorebook blurred and this one does not.
 
 Within that narrower sense, "Lavion" further specifies one of three overlapping things depending on context: the ancestral holding of House de Lavion, the small ducal seat from which Genovrast rose; the kingdom itself, founded in 998 AR and still ruling the greater part of the basin at the time of writing; or, informally, the whole of the Varsenne as it currently stands under that kingdom's rule. This lorebook avoids the third, loosest usage wherever precision matters, in favor of "the Varsenne Basin" for the region and "Lavion" or "the kingdom" for the polity specifically.
 
